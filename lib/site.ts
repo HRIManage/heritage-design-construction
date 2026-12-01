@@ -26,8 +26,14 @@ export const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ??
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
 
-// Profiles for the business schema. Add each URL once it exists (Google Business Profile, Facebook, Houzz).
-export const SAME_AS: string[] = [];
+// Social profiles, shown in the footer. Add Google Business Profile and Houzz here once they exist.
+export const SOCIAL: { label: string; href: string }[] = [
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596922232072" },
+  { label: "Instagram", href: "https://www.instagram.com/heritagedesignconstruction/" },
+];
+
+// Profiles for the business schema (sameAs), so Google can tie them to this website.
+export const SAME_AS: string[] = SOCIAL.map((s) => s.href);
 
 export const CITIES = [
   "Olympia", "Lacey", "Tumwater", "Tacoma", "Puyallup", "Lakewood", "University Place", "Gig Harbor", "Federal Way", "Auburn",

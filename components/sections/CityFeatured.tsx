@@ -41,14 +41,14 @@ export function CityHero({ design, eyebrow, title, lede, image, alt, url, name, 
         <div className="ch-split">
           {copy}
           <figure>
-            <Image src={image} alt={alt} fill priority sizes="(max-width: 860px) 100vw, 55vw" />
+            <Image src={image} alt={alt} fill preload sizes="(max-width: 860px) 100vw, 55vw" />
           </figure>
         </div>
       )}
       {design === "olympia" && (
         <>
           <figure className="ch-bg">
-            <Image src={image} alt={alt} fill priority sizes="100vw" />
+            <Image src={image} alt={alt} fill preload sizes="100vw" />
           </figure>
           <div className="wrap">{copy}</div>
         </>
@@ -57,7 +57,7 @@ export function CityHero({ design, eyebrow, title, lede, image, alt, url, name, 
         <>
           <div className="wrap">{copy}</div>
           <figure className="ch-pano">
-            <Image src={image} alt={alt} fill priority sizes="100vw" />
+            <Image src={image} alt={alt} fill preload sizes="100vw" />
           </figure>
         </>
       )}
@@ -104,7 +104,7 @@ export function TacomaFeature({ f, name }: { f: Featured; name: string }) {
             <div className="eyebrow">{name} projects</div>
             <h2 className="h2">{f.asksTitle[0]} <em>{f.asksTitle[1]}</em></h2>
             <ol>
-              {f.asks.map((a, n) => (
+              {f.asks.map((a) => (
                 <li key={a.t}>
                   <div>
                     <h3>{a.t}</h3>
@@ -175,7 +175,7 @@ export function UpFeature({ f, name }: { f: Featured; name: string }) {
           <div className="eyebrow">{name} projects</div>
           <h2 className="h2">{f.asksTitle[0]} <em>{f.asksTitle[1]}</em></h2>
           <ol>
-            {f.asks.map((a, n) => (
+            {f.asks.map((a) => (
               <li key={a.t}>
                 <h3>{a.t}</h3>
                 <p>{a.p}</p>

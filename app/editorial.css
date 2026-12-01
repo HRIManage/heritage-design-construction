@@ -49,7 +49,7 @@
 
 /* footer: warm charcoal gray, lighter than the near-black sections */
 footer{background:#1F2022;color:#cfcdc7;border-top:0}
-.foot h4{color:#F2F0EC}
+.foot h4,.foot .foot-h{color:#F2F0EC}
 .foot a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .foot .brand img{filter:brightness(1.25) contrast(1.1) drop-shadow(0 0 14px rgba(255,255,255,.08))}
 .legal{border-top-color:#3a3b3e;color:#b3b1ab}
@@ -302,7 +302,7 @@ header.site.solid{background:rgba(31,32,34,.97);border-bottom-color:rgba(255,255
 }
 /* Readable small labels: Ben found the tiny tracked uppercase text hard to read, so every label
    is set larger, bolder, less spaced out and with more contrast. */
-.eyebrow,.cta2-visit small,.idx-k,.dbd-tag,.form label,.info small,.city-grid li small,.posts .num,.svc-hint,.figs small,.visit small,.foot h4,
+.eyebrow,.cta2-visit small,.idx-k,.dbd-tag,.form label,.info small,.city-grid li small,.posts .num,.svc-hint,.figs small,.visit small,.foot h4,.foot .foot-h,
 .svc2 .tag,.svc .tag,.kp .tag,.pf .tag,.stat small,.pillars .cap,.hero-cap span,.why-foot,.ba-tag,.kp .badge,.pf .view,
 .td-snap span,.td-price small,.td-stat span,.cta2 .td-trust,.reasons-fig figcaption,.td-quote figcaption,.tl2-card h3,.ed-head .eyebrow{
   font-size:14px!important;font-weight:600;letter-spacing:.1em!important}
@@ -311,7 +311,7 @@ header.site.solid{background:rgba(31,32,34,.97);border-bottom-color:rgba(255,255
 .td-price small,.td-stat span,.reasons-fig figcaption,.td-quote figcaption,.dbd-tag{color:#3f4246}
 .eyebrow,.figs small,.visit small,.td-snap span,.tl2-card h3,.kp .tag{color:#dedcd6}
 .on-light .eyebrow,.cta2 .eyebrow{color:#3f4246}
-.foot h4{color:#F2F0EC}
+.foot h4,.foot .foot-h{color:#F2F0EC}
 .foot a,.foot p,.foot li{color:#e2e0da}
 .legal{color:#c9c7c1}
 /* Pinned reasons: left column sticks, the list is tall enough to scroll past it, and the row at
@@ -1073,6 +1073,7 @@ a.hpf-item:hover>img{transform:scale(1.03)}
 .qf input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
 .qf .btn{padding:20px;margin-top:4px;font-weight:600}
 .qf-fine{margin:0;font-size:13.5px;line-height:1.6;color:#6b6e72}
+.qf-fine a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .qf-done h3{font-size:28px;margin-bottom:10px}
 .qf-done .tbd{white-space:normal}
 .cc-alt{margin:0;font-size:15.5px;color:#cbc8c2}
@@ -1109,6 +1110,7 @@ a.hpf-item:hover>img{transform:scale(1.03)}
 /* inner-page heroes: photo on the right, a deep fade on the left where the text sits */
 .phero .bgimg::after{background:linear-gradient(90deg,rgba(15,16,16,.94) 0%,rgba(15,16,16,.86) 34%,rgba(15,16,16,.45) 66%,rgba(15,16,16,.18) 100%),linear-gradient(180deg,rgba(15,16,16,.55) 0%,transparent 30%,transparent 62%,rgba(15,16,16,.7) 100%)}
 .phero .bgimg{background-position:70% 50%}
+.phero .bgimg img{object-position:70% 50%}
 .phero .wrap{z-index:1}
 @media (max-width:860px){.phero .bgimg::after{background:linear-gradient(180deg,rgba(15,16,16,.72) 0%,rgba(15,16,16,.78) 50%,rgba(15,16,16,.92) 100%)}}
 

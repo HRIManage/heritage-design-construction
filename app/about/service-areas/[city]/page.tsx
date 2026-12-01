@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!c) return {};
   return {
     alternates: { canonical: `/about/service-areas/${c.slug}` },
-    title: `${c.name} Kitchen & Bath Remodeling | Design-Build Contractor, ${c.name} WA`,
+    title: `${c.name} Kitchen & Bath Remodeling`,
     description: c.lede,
   };
 }
@@ -149,7 +149,7 @@ export default async function CityPage({ params }: Props) {
           <div className="eyebrow">{p3([`Why ${c.name} chooses Heritage`, `Why homeowners in ${c.name} call us`, `What sets us apart in ${c.name}`])}</div>
           <h2 className="h2">{c.why[0]} <em>{c.why[1]}</em></h2>
           <ol className="ct-list">
-            {reasons.map(([t, p], i) => (
+            {reasons.map(([t, p]) => (
               <li key={t}>
                 <h3>{t}</h3>
                 <p>{p}</p>
@@ -386,7 +386,7 @@ export default async function CityPage({ params }: Props) {
             <h2 className="h2">{f.asksTitle[0]} <em>{f.asksTitle[1]}</em></h2>
           </div>
           <ol className="ct-asks-list">
-            {f.asks.map((a, n) => (
+            {f.asks.map((a) => (
               <li key={a.t}>
                 <h3>{a.t}</h3>
                 <p>{a.p}</p>

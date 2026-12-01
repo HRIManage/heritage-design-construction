@@ -17,9 +17,9 @@ const COUNTIES = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "/about/service-areas" },
-  title: "Service Areas | South Sound Remodeling",
+  title: "South Sound Service Areas",
   description:
-    "Heritage Design & Construction designs and builds across the South Sound: Olympia, Lacey, Tumwater, Tacoma, Puyallup, Lakewood, Gig Harbor, Federal Way, Shelton and more.",
+    "We design and build across the South Sound: Olympia, Lacey, Tumwater, Tacoma, Puyallup, Lakewood, Gig Harbor, Federal Way, Shelton and more.",
 };
 
 export default function ServiceAreasPage() {

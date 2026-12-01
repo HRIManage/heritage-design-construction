@@ -4,7 +4,7 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/resources/advice-blog" },
-  title: "Advice & Blog | Remodeling Resources",
+  title: "Remodeling Advice & Blog",
   description: "Planning advice for kitchen, bathroom, whole-home and commercial projects from the Heritage Design & Construction team.",
 };
 
@@ -41,7 +41,7 @@ export default function BlogPage() {
               <article key={i}>
                 <div className="ph">Article image</div>
                 <span className="num">{p.topic} · [X] min read</span>
-                <h3>[Article title]</h3>
+                <h2 className="post-t">[Article title]</h2>
                 <p>[One-sentence summary of the article.]</p>
               </article>
             ))}

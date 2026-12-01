@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about/showroom" },
   title: "Showroom in Lacey, WA",
   description:
-    "Visit Heritage Design Center at 8695 Martin Way E #101 in Lacey, WA. See cabinetry, countertops, tile and stone, plumbing fixtures and hardware, and make every selection with a designer.",
+    "Visit Heritage Design Center at 8695 Martin Way E #101, Lacey, WA. See cabinetry, countertops, tile, fixtures and hardware, and choose with a designer.",
 };
 
 // What a visit gets you, and how a visit runs. Kept as data so marketing can tweak the wording.

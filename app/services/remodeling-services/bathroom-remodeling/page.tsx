@@ -7,9 +7,9 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services/bathroom-remodeling" },
-  title: "Custom Bathroom Remodeling | Lacey, Olympia & the South Sound",
+  title: "Bathroom Remodeling in Lacey, WA",
   description:
-    "Full custom bathroom remodels from Heritage Design & Construction: new layouts, custom showers, tubs, vanities, tile and stone, with every selection made in our Lacey showroom.",
+    "Custom bathroom remodels in the South Sound: new layouts, showers, tubs, vanities, tile and stone, with every selection made in our Lacey showroom.",
 };
 
 const B = "/services/remodeling-services/bathroom-remodeling";
