@@ -168,7 +168,7 @@ export default async function CityPage({ params }: Props) {
           <div className="eyebrow">{pick(["A recent transformation", "Before and after", "Drag to compare", "One of our remodels"])}</div>
           <h2 className="h2">{ba.t} <em>{ba.em}</em></h2>
           <p>{c.intro[0]}</p>
-          <p className="ct-ba-tag"><Tbd>[Name the {c.name} project shown here, or swap in one from {c.name}.]</Tbd></p>
+          <p className="ct-ba-tag">{p3(["A Heritage remodel from our portfolio.", "Shown: a recent project from our portfolio.", "A finished Heritage project, start to finish."])}</p>
           <Link className="link" href="/portfolio">{p3(["See more of our work →", "Browse the portfolio →", "More finished projects →"])}</Link>
         </div>
         <BeforeAfter
