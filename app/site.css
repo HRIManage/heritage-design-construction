@@ -538,6 +538,6 @@ footer{background:var(--charcoal);border-top:1px solid #222;padding-block:72px 3
 @media (max-width:560px){.foot{grid-template-columns:1fr 1fr}}
 
 /* Skip link: hidden until a keyboard user tabs to it */
-.skip{position:fixed;left:16px;top:-80px;z-index:1000;padding:12px 18px;background:var(--offwhite);color:var(--ink);font:600 14px/1 var(--body);text-decoration:none;transition:top .2s}
-.skip:focus{top:16px;outline:2px solid var(--ink);outline-offset:2px}
+.skip{position:fixed;left:16px;top:16px;z-index:1000;padding:12px 18px;background:var(--offwhite);color:var(--ink);font:600 14px/1 var(--body);text-decoration:none;transform:translateY(-200%);opacity:0;pointer-events:none}
+.skip:focus{transform:none;opacity:1;pointer-events:auto;outline:2px solid var(--ink);outline-offset:2px}
 .foot .foot-h{font-family:var(--body);line-height:1.65}

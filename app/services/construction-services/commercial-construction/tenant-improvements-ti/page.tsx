@@ -41,8 +41,8 @@ export default function TiPage() {
         title={<>Clear steps, <em>one team.</em></>}
         steps={[
           { title: "Walkthrough & design", text: "We review the space and plan the build-out." },
-          { title: "Pricing & selections", text: "[Describe how you quote and select materials.]" },
-          { title: "Build-out", text: "Our team builds the space. [Typical timeline to confirm.]" },
+          { title: "Pricing & selections", text: "A clear, itemized proposal. Finishes are chosen with a designer at Heritage Design Center and ordered early." },
+          { title: "Build-out", text: "Our team builds the space on the schedule agreed before work starts, through to the final walkthrough." },
         ]}
       />
       <Gallery eyebrow="Projects" title={<>Recent <em>build-outs.</em></>} labels={["Empty suite before the build-out", "Framing and finishes in progress", "Finished suite, ready to open"]} />
@@ -50,7 +50,8 @@ export default function TiPage() {
         title={<>TI <em>questions.</em></>}
         items={[
           { q: "Do you work directly with landlords and brokers?", a: "Yes. We work with tenants, landlords and brokers on tenant improvement projects." },
-          { q: "How long does a typical build-out take?", a: "[Typical timeline to confirm.]" },
+          { q: "How long does a typical build-out take?", a: "It depends on the size of the space and the permits it needs. We give you a schedule with your proposal and plan it around your lease or opening date." },
+          { q: "Do you handle permits?", a: "Yes. We prepare the permit applications and coordinate inspections with the city or county." },
         ]}
       />
       <Contact title={<>Let’s talk about <em>your space.</em></>} />
