@@ -1,7 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { CITIES, SITE } from "@/lib/site";
+import { sendLead } from "@/lib/send-lead";
 
 const TYPES = [
   "Custom kitchen remodel",
@@ -15,26 +17,35 @@ const TYPES = [
   "Not sure yet",
 ];
 
-// Consultation request. Not connected to a form or scheduling tool yet: the owner still has to choose one.
+// Consultation request. Sent to /api/lead, which emails it to the team (see app/api/lead/route.ts).
 export default function ContactForm() {
-  const [sent, setSent] = useState(false);
-  if (sent)
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [error, setError] = useState("");
+  if (state === "sent")
     return (
       <div className="form-done" role="status">
         <h3 style={{ fontSize: 28, marginBottom: 10 }}>Thank you.</h3>
-        <p className="tbd" style={{ whiteSpace: "normal" }}>
-          [Preview only: this form is not connected yet. Once a form tool is chosen, requests will be delivered to the team.]
+        <p style={{ whiteSpace: "normal" }}>
+          Your request is on its way to our team. We&apos;ll call you within <span className="tbd">[one business day]</span> to set up your consultation.
         </p>
       </div>
     );
   return (
     <form
       className="form"
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        setSent(true);
+        setState("sending");
+        const r = await sendLead(e.currentTarget);
+        if (r.ok) setState("sent");
+        else {
+          setError(r.error ?? "");
+          setState("error");
+        }
       }}
     >
+      {/* Left empty by people, filled in by spam bots. */}
+      <div className="hp" aria-hidden="true"><input name="company" tabIndex={-1} autoComplete="off" /></div>
       <label>Name<input name="name" autoComplete="name" required /></label>
       <label>Phone<input name="phone" type="tel" autoComplete="tel" required /></label>
       <label>Email<input name="email" type="email" autoComplete="email" /></label>
@@ -81,9 +92,16 @@ export default function ContactForm() {
         </select>
       </label>
       <div className="full btns" style={{ alignItems: "center" }}>
-        <button className="btn btn-ink btn-xl" type="submit">Request my consultation →</button>
-        <span className="note">We reply within <span className="tbd">[one business day]</span>. Prefer to talk? Call <a href={SITE.tel}>{SITE.phone}</a>.</span>
+        <button className="btn btn-ink btn-xl" type="submit" disabled={state === "sending"}>
+          {state === "sending" ? "Sending…" : "Request my consultation →"}
+        </button>
+        <span className="note">We reply within <span className="tbd">[one business day]</span>. Prefer to talk? Call <a href={SITE.tel}>{SITE.phone}</a>. See how we handle your details in our <Link href="/privacy">privacy policy</Link>.</span>
       </div>
+      {state === "error" && (
+        <p className="full form-err" role="alert">
+          {error ? `${error} ` : "Sorry, your request didn't go through. "}Please try again, or call us at <a href={SITE.tel}>{SITE.phone}</a>.
+        </p>
+      )}
     </form>
   );
 }

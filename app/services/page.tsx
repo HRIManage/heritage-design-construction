@@ -8,9 +8,9 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services" },
-  title: "Services | Design, Remodeling & Construction",
+  title: "Design, Remodeling & Construction",
   description:
-    "Design, remodeling and construction from one company in Lacey, WA: custom kitchens, cabinet refacing, the 10-Day Kitchen and Fast Bath programs, whole-home remodels and commercial tenant improvements.",
+    "Design, remodeling and construction from one Lacey, WA company: custom kitchens, refacing, 10-Day Kitchen, Fast Bath, whole-home and commercial work.",
 };
 
 export default function ServicesPage() {

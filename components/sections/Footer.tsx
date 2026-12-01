@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CITIES, SITE } from "@/lib/site";
+import { CITIES, SITE, SOCIAL } from "@/lib/site";
 import { cityHref } from "@/lib/cities";
 
 // The towns we serve; the ones with their own page are links.
@@ -58,6 +58,8 @@ const COLS = [
 ];
 
 export default function Footer() {
+  // Set at build time; every deploy rebuilds the site.
+  const year = new Date().getFullYear();
   return (
     <footer>
       <div className="wrap">
@@ -87,13 +89,24 @@ export default function Footer() {
                 <dt>Email</dt>
                 <dd>{SITE.email ? <a href={`mailto:${SITE.email}`}>{SITE.email}</a> : <span className="tbd">[Email]</span>}</dd>
               </div>
+              <div>
+                <dt>Follow</dt>
+                <dd className="foot-social">
+                  {SOCIAL.map((x, i) => (
+                    <span key={x.href}>
+                      {i > 0 && " · "}
+                      <a href={x.href} target="_blank" rel="noopener">{x.label}</a>
+                    </span>
+                  ))}
+                </dd>
+              </div>
             </dl>
           </div>
           {[[COLS[0]], [COLS[1], COLS[2]], [COLS[3]]].map((col) => (
             <div key={col[0].title} className="foot-col">
               {col.map((c) => (
                 <div key={c.title}>
-                  <h4>{c.title}</h4>
+                  <h2 className="foot-h">{c.title}</h2>
                   <ul>
                     {c.links.map(([label, href]) => (
                       <li key={label}>
@@ -106,9 +119,9 @@ export default function Footer() {
             </div>
           ))}
           <div className="areas-col">
-            <h4>
+            <h2 className="foot-h">
               <Link href="/about/service-areas">Service areas</Link>
-            </h4>
+            </h2>
             <CityList />
           </div>
           {/* phones: the same links folded into tap-to-open groups */}
@@ -138,16 +151,16 @@ export default function Footer() {
         </div>
         <div className="legal">
           <span className="legal-full">
-            © 2026 Heritage Design &amp; Construction · Family owned since 2004 · WA Contractor Lic. <span className="tbd">[#]</span> · Insured <span className="tbd">[carrier]</span> · <span className="tbd">[BBB / NKBA]</span>
+            © {year} Heritage Design &amp; Construction · Family owned since 2004 · WA Contractor Lic. <span className="tbd">[#]</span> · Insured <span className="tbd">[carrier]</span> · <span className="tbd">[BBB / NKBA]</span>
           </span>
           <span>
             Sister company:{" "}
             <a href="https://www.heritagedesignctr.com" target="_blank" rel="noopener">
               <b>Heritage Design Center</b>
             </a>{" "}
-            · Privacy · Terms · Accessibility
+            · <Link href="/privacy">Privacy</Link> · <Link href="/accessibility">Accessibility</Link>
           </span>
-          <span className="legal-short">© 2026 Heritage Design &amp; Construction · WA Lic. <span className="tbd">[#]</span></span>
+          <span className="legal-short">© {year} Heritage Design &amp; Construction · WA Lic. <span className="tbd">[#]</span></span>
         </div>
       </div>
     </footer>

@@ -7,7 +7,7 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/resources/faqs" },
-  title: "FAQs | Remodeling Questions Answered",
+  title: "Remodeling FAQs",
   description:
     "Answers about the 10-Day Kitchen Program, Fast Bath, cabinet refacing, our Lacey showroom, warranty, licensing and the South Sound areas we serve.",
 };

@@ -10,9 +10,9 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services/bathroom-remodeling/fast-bath-program" },
-  title: "Fast Bath Program | Bathroom Upgrades in Lacey, WA",
+  title: "Fast Bath Program, Lacey WA",
   description:
-    "Fast, quality bathroom upgrades that keep your layout: tub-to-shower conversions, shower and tub replacements, vanities, fixtures and accessible bathrooms, planned and installed by a local South Sound team.",
+    "Fast bathroom upgrades that keep your layout: tub-to-shower conversions, new showers, tubs, vanities and accessible baths from a local South Sound team.",
 };
 
 const F = "/services/remodeling-services/bathroom-remodeling/fast-bath-program";

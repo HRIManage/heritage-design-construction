@@ -10,9 +10,9 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services/kitchen-remodeling" },
-  title: "Kitchen Remodeling | Custom Kitchens in the South Sound",
+  title: "Kitchen Remodeling in Lacey, WA",
   description:
-    "Custom kitchen remodeling from Heritage Design & Construction in Lacey, WA: premium cabinetry, natural stone, layout changes and every selection made in our showroom.",
+    "Custom kitchen remodeling in Lacey, WA: premium cabinetry, natural stone, layout changes and every selection made with a designer in our showroom.",
 };
 
 const K = "/services/remodeling-services/kitchen-remodeling";

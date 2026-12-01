@@ -12,7 +12,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services" },
-  title: "Remodeling Services | Kitchens, Baths & Whole Home",
+  title: "Kitchen, Bath & Home Remodeling",
   description:
     "Custom kitchen remodels, cabinet refacing, the 10-Day Kitchen Program, bathroom remodels, the Fast Bath Program and whole-home remodeling across the South Sound.",
 };
