@@ -1,13 +1,13 @@
 // Business facts and navigation shared by every page. Only facts the owner has confirmed go here.
 export const SITE = {
   name: "Heritage Design & Construction",
-  url: "https://[domain-to-confirm]",
+  url: "https://buildhdc.com",
   phone: "(360) 557-3444",
   tel: "tel:+13605573444",
   showroomPhone: "(360) 557-3441",
   showroomTel: "tel:+13605573441",
-  // leave empty until the owner confirms it; pages show an [Email] placeholder meanwhile
-  email: "",
+  // main business email; every contact spot shows it as a mailto link
+  email: "office@buildhdc.com",
   street: "8695 Martin Way E #101",
   city: "Lacey",
   region: "WA",
@@ -20,11 +20,11 @@ export const SITE = {
   tourVideo: "",
 };
 
-// Absolute address used for canonical links, the sitemap and share images. Set NEXT_PUBLIC_SITE_URL once the
-// domain is live; on Vercel the project's production address is used until then.
+// Absolute address used for canonical links, the sitemap, robots.txt, the business schema and share images.
+// Production builds always use the real domain (buildhdc.com); `next dev` uses localhost. NEXT_PUBLIC_SITE_URL
+// overrides both if it is ever needed.
 export const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+  process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "production" ? SITE.url : "http://localhost:3000");
 
 // Profiles for the business schema. Add each URL once it exists (Google Business Profile, Facebook, Houzz).
 export const SAME_AS: string[] = [];

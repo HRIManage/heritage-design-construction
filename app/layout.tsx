@@ -36,7 +36,6 @@ export const metadata: Metadata = {
   },
   description:
     "Custom kitchens, whole-home remodeling, cabinet refacing and the 10-Day Kitchen and Fast Bath programs. Showroom at 8695 Martin Way E #101, Lacey, WA.",
-  icons: { icon: "/brand/heritage-mark.webp" },
 };
 
 export default function RootLayout({
@@ -68,6 +67,7 @@ export default function RootLayout({
             ],
             ...(SAME_AS.length ? { sameAs: SAME_AS } : {}),
             telephone: "+1-360-557-3444",
+            email: SITE.email,
             foundingDate: "2004",
             address: {
               "@type": "PostalAddress",
