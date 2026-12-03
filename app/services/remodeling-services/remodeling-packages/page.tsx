@@ -53,7 +53,7 @@ export default function PackagesPage() {
       <PageHero
         eyebrow="Remodeling packages"
         title={<>Focused remodels, <em>clear scope.</em></>}
-        image="/images/kitchens.webp"
+        image="/images/sr-wetbar.webp"
         lede="When your layout already works, one of our packages gets you a new kitchen or bath with less time and disruption."
         crumbs={[
           { label: "Services", href: "/services" },

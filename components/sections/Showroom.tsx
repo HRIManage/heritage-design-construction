@@ -2,15 +2,18 @@ import { BRANDS } from "@/components/sections/Brands";
 import { SITE } from "@/lib/site";
 import PhotoDeck from "@/components/ui/PhotoDeck";
 
-// Swap in real showroom photos here when the pro shoot is done.
+// Real photos of the Lacey showroom.
 export const SHOWROOM_PHOTOS = [
-  { src: "/images/showroom.webp", alt: "Material selection boards with stone, tile and finish samples" },
   { src: "/images/hdc-showroom-floor.webp", alt: "The Heritage Design Center showroom floor with full kitchen displays and a waterfall island" },
+  { src: "/images/sr-wide.webp", alt: "Lectus and Showplace kitchen displays across the showroom" },
+  { src: "/images/sr-showplace.webp", alt: "A Showplace kitchen display with a waterfall island and brass stools" },
+  { src: "/images/sr-lectus.webp", alt: "A Lectus kitchen display in sage green and dark wood" },
+  { src: "/images/sr-showers.webp", alt: "Two walk-in shower displays in brass and matte black" },
+  { src: "/images/sr-vanity.webp", alt: "A white oak double vanity display with brass mirrors" },
+  { src: "/images/sr-slab-tub.webp", alt: "Quartz slab samples beside a tub and shower display" },
+  { src: "/images/sr-wetbar.webp", alt: "A walnut wet bar display with wine storage" },
+  { src: "/images/sr-pantry.webp", alt: "A rustic oak pantry display with a glass-door refrigerator" },
   { src: "/images/hdc-reception.webp", alt: "The Heritage Design Center front desk and waiting area" },
-  { src: "/images/sr-design-review.webp", alt: "A designer walking a couple through a 3D kitchen rendering" },
-  { src: "/images/svc-design.webp", alt: "Planning a kitchen design with a designer" },
-  { src: "/images/sr-door-samples.webp", alt: "Cabinet door samples with brass hardware and fabric swatches" },
-  { src: "/images/sr-tile.webp", alt: "A blue tile backsplash sample with a brass faucet" },
 ];
 
 // Showroom split. On the homepage `extras` adds the photo deck and the brand logo strip.

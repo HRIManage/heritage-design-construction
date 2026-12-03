@@ -45,12 +45,12 @@ const BA = {
 };
 // Each service has three wordings; a city page takes one, so the list does not repeat word for word.
 const SERVICES: { t: string; href: string; img: string; p: [string, string, string] }[] = [
-  { t: "Kitchen remodeling", img: "/images/kitchens.webp", href: `${R}/kitchen-remodeling`, p: [
+  { t: "Kitchen remodeling", img: "/images/sr-lectus.webp", href: `${R}/kitchen-remodeling`, p: [
     "New layouts, custom cabinetry, stone and lighting, designed in our showroom.",
     "From a fresh look on the same footprint to a full open-plan rebuild.",
     "Cabinets, counters, flooring and lighting, planned and built by one team.",
   ] },
-  { t: "Bathroom remodeling", img: "/images/bath-zen.webp", href: `${R}/bathroom-remodeling`, p: [
+  { t: "Bathroom remodeling", img: "/images/sr-vanity.webp", href: `${R}/bathroom-remodeling`, p: [
     "Primary suites, guest baths and walk-in showers.",
     "Tile showers, freestanding tubs, new vanities and better storage.",
     "From a quick hall-bath refresh to a full primary suite.",
@@ -91,14 +91,14 @@ const STEPS = [
 const WHY_IMG = [
   ["/images/hdc-showroom-floor.webp", "The Heritage Design Center showroom in Lacey"],
   ["/images/office-conference.webp", "The design meeting room at the Lacey office"],
-  ["/images/sr-door-samples.webp", "Cabinet door samples in the showroom"],
-  ["/images/sr-tile.webp", "Tile samples on display in the showroom"],
+  ["/images/sr-showplace.webp", "A Showplace kitchen display in the showroom"],
+  ["/images/sr-showers.webp", "Shower displays in the showroom"],
   ["/images/svc-design.webp", "Design drawings and material samples"],
 ];
 const VISIT_IMG = [
   ["/images/sr-consult.webp", "A design consultation in the showroom"],
   ["/images/hdc-reception.webp", "The Heritage Design Center front desk in Lacey"],
-  ["/images/sr-tile.webp", "Tile and stone samples in the showroom"],
+  ["/images/sr-slab-tub.webp", "Quartz slab samples and a tub display in the showroom"],
 ];
 
 export default async function CityPage({ params }: Props) {
