@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Source_Serif_4, Manrope } from "next/font/google";
+import { Cormorant_Garamond, Jost } from "next/font/google";
 import "./globals.css";
 import "./site.css";
 import "./pages.css";
 import "./motion.css";
 import "./editorial.css";
+import "./premium.css";
 import Header from "@/components/sections/Header";
 import MenuSheet from "@/components/sections/MenuSheet";
 import MobileBar from "@/components/MobileBar";
@@ -13,14 +14,16 @@ import SiteEffects from "@/components/SiteEffects";
 import JsonLd from "@/components/ui/JsonLd";
 import { BASE_URL, CITIES, SAME_AS, SITE } from "@/lib/site";
 
-const serif = Source_Serif_4({
+// Display + body pairing shared with the sister site (Heritage Design Center): Cormorant Garamond headlines, Jost text.
+// The CSS variable names stay the same so every existing style picks the new faces up.
+const serif = Cormorant_Garamond({
   variable: "--font-serif",
   subsets: ["latin"],
   style: ["normal", "italic"],
-  axes: ["opsz"],
+  weight: ["400", "500", "600"],
 });
 
-const manrope = Manrope({
+const manrope = Jost({
   variable: "--font-manrope",
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],

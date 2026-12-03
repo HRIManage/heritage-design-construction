@@ -1,0 +1,68 @@
+/* Premium layer, modeled on the sister site (heritagedesignctr.com): Cormorant Garamond headlines with an
+   accented italic second phrase, light Jost text, quiet uppercase labels, more air between sections and
+   slower, softer motion. HDC keeps its own colors: the accent is silver/chrome, never brass or gold.
+   Loaded last, so it only restyles; remove the import in app/layout.tsx to roll it back. */
+
+:root{
+  --display:var(--font-serif),"Cormorant Garamond",Georgia,serif;
+  --body:var(--font-manrope),"Jost","Helvetica Neue",Arial,sans-serif;
+  /* silver accents for italic headline words: bright chrome on dark, brushed steel on light */
+  --silver-dark:linear-gradient(100deg,#9da0a5 0%,#e9eaec 38%,#ffffff 52%,#c3c5c9 70%,#8e9196 100%);
+  --silver-light:linear-gradient(100deg,#3d4045 0%,#73777d 40%,#a4a7ac 55%,#5c6066 75%,#383b3f 100%);
+  --hair:rgba(201,198,191,.22);
+  --ease-lux:cubic-bezier(.22,.61,.24,1);
+}
+
+/* ---------- type ---------- */
+body{font-weight:400;letter-spacing:.005em}
+h1,h2,h3,h4,blockquote{font-weight:500;letter-spacing:-.012em;font-size-adjust:.45!important}
+body{font-variant-numeric:lining-nums}
+h1 em,h2 em,h3 em{font-weight:500;font-style:italic}
+.h2{font-size:clamp(38px,4.6vw,64px);line-height:1.04}
+.hero h1{text-transform:none;letter-spacing:-.015em;line-height:1}
+
+/* the sister site's signature: the italic phrase carries the accent color (silver here) */
+h1 em,h2 em,.h2 em{background:var(--silver-dark);background-size:220% 100%;background-position:30% 0;-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em;transition:background-position 1.8s var(--ease-lux)}
+.on-light h1 em,.on-light h2 em,.on-light .h2 em{background-image:var(--silver-light)}
+h1:hover em,h2:hover em{background-position:80% 0}
+@media (forced-colors:active){h1 em,h2 em{color:CanvasText;background:none}}
+
+/* numbered rows and list numerals: italic display, silver */
+.rn,.hpf3-n,.reasons-list .rn{font-family:var(--display);font-style:italic;font-weight:500;color:#9a9da2}
+.on-light .rn{color:#6f7378}
+
+/* body copy: lighter and roomier like the sister site, still readable */
+p{line-height:1.75}
+.lede,.sec-head p,.hero .lede{font-weight:300;font-size:clamp(17px,1.35vw,19px);line-height:1.75}
+.on-light p{color:#3a3c3f}
+.on-light .sec-head p,.on-light .lede{color:#45484c}
+
+/* small uppercase labels */
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.3em;color:#aeb1b5}
+.on-light .eyebrow{color:#6b6e72}
+.eyebrow::after,.eyebrow.lead::before{width:56px}
+
+/* buttons: finer, wider tracking, more padding */
+.btn{font:500 12.5px/1 var(--body);letter-spacing:.24em;padding:18px 34px;transition:background .45s var(--ease-lux),color .45s var(--ease-lux),border-color .45s var(--ease-lux),filter .45s,transform .45s var(--ease-lux)}
+.link{font-size:12.5px;letter-spacing:.24em}
+.menu>li>a,.menu>li>button{font-weight:500;letter-spacing:.16em;font-size:13px}
+.drop a{font-weight:500;font-size:12.5px;letter-spacing:.16em}
+
+/* ---------- space ---------- */
+.band{padding-block:clamp(88px,10.5vw,156px)}
+.sec-head{margin-bottom:clamp(56px,6vw,88px)}
+.wrap{max-width:1320px}
+
+/* hairlines in place of heavier rules */
+hr,.rule{border:0;height:1px;background:var(--hair)}
+
+/* ---------- photos: slow, soft hover like a gallery ---------- */
+.sphoto,figure img{transition:transform 1.4s var(--ease-lux),filter .8s var(--ease-lux)}
+a:hover .sphoto,figure:hover>img{transform:scale(1.03)}
+
+/* ---------- motion: slower, calmer reveals ---------- */
+[data-rv].rv-go{transition-duration:1.2s!important;transition-timing-function:var(--ease-lux)!important}
+@media (prefers-reduced-motion:reduce){h1 em,h2 em{transition:none}.sphoto,figure img{transition:none}}
+
+/* big stat numerals: Cormorant's "1" reads like a capital I ("IO days"), so large figures use light Jost */
+.prog-num strong,.td-stat strong,.td-snap strong,.dbd2-num{font-family:var(--body)!important;font-weight:300!important;letter-spacing:-.04em!important;font-size-adjust:none!important}
