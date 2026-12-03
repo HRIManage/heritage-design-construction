@@ -90,14 +90,14 @@ const STEPS = [
 ];
 const WHY_IMG = [
   ["/images/showroom.webp", "The Heritage Design Center showroom in Lacey"],
-  ["/images/sr-design-review.webp", "A designer reviewing plans in the showroom"],
+  ["/images/office-conference.webp", "The design meeting room at the Lacey office"],
   ["/images/sr-door-samples.webp", "Cabinet door samples in the showroom"],
   ["/images/sr-tile.webp", "Tile samples on display in the showroom"],
   ["/images/svc-design.webp", "Design drawings and material samples"],
 ];
 const VISIT_IMG = [
   ["/images/sr-consult.webp", "A design consultation in the showroom"],
-  ["/images/hero-showroom.webp", "Inside the Heritage showroom"],
+  ["/images/office-lobby.webp", "The front lounge at the Heritage office in Lacey"],
   ["/images/sr-tile.webp", "Tile and stone samples in the showroom"],
 ];
 
@@ -372,7 +372,7 @@ export default async function CityPage({ params }: Props) {
                 <div className="eyebrow">Walk through the showroom</div>
                 <h2 className="h2">Walk the showroom <em>from home.</em></h2>
               </div>
-              <p>Step through the showroom in 3D, watch the video tour, or click through the five stops from first conversation to final selections. This is where every Heritage remodel is planned.</p>
+              <p>Step through the showroom in 3D, watch the video tour, or click through each stop from the front door to final selections. This is where every Heritage remodel is planned.</p>
             </div>
             <ShowroomTour stops={TOUR} tourUrl={SITE.tourUrl || undefined} tourVideo={SITE.tourVideo || undefined} />
           </div>

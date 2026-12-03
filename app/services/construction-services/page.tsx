@@ -71,8 +71,8 @@ export default function ConstructionPage() {
             </div>
           </div>
           <div className="cards">
-            <div className="ph shot" style={{ aspectRatio: "4/3" }}><small>Photo to come</small>Finished commercial interior</div>
-            <div className="ph shot" style={{ aspectRatio: "4/3" }}><small>Photo to come</small>Tenant improvement build-out</div>
+            <div className="sphoto gal-ph" role="img" aria-label="Finished commercial interior: front lounge with slat walls and polished concrete" style={{ backgroundImage: "url(/images/office-lobby.webp)" }} />
+            <div className="sphoto gal-ph" role="img" aria-label="Tenant improvement build-out: glass-walled conference room" style={{ backgroundImage: "url(/images/office-conference.webp)" }} />
             <div className="ph shot" style={{ aspectRatio: "4/3" }}><small>Photo to come</small>Crew on a commercial job site</div>
           </div>
         </div>

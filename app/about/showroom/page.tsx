@@ -211,7 +211,7 @@ export default function ShowroomPage() {
       </section>
 
       <section className="split bg-off on-light">
-        <div className="sphoto" role="img" aria-label="The Heritage Design Center showroom floor" style={{ backgroundImage: "url(/images/sr-design-review.webp)" }}></div>
+        <div className="sphoto" role="img" aria-label="The lit onyx front desk at the Lacey office" style={{ backgroundImage: "url(/images/office-reception-desk.webp)" }}></div>
         <div className="copy">
           <div className="eyebrow">Plan your visit</div>
           <h2 className="h2">Visit us <em>in Lacey.</em></h2>
