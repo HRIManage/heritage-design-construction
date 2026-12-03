@@ -89,7 +89,7 @@ const STEPS = [
   ],
 ];
 const WHY_IMG = [
-  ["/images/showroom.webp", "The Heritage Design Center showroom in Lacey"],
+  ["/images/hdc-showroom-floor.webp", "The Heritage Design Center showroom in Lacey"],
   ["/images/office-conference.webp", "The design meeting room at the Lacey office"],
   ["/images/sr-door-samples.webp", "Cabinet door samples in the showroom"],
   ["/images/sr-tile.webp", "Tile samples on display in the showroom"],
@@ -97,7 +97,7 @@ const WHY_IMG = [
 ];
 const VISIT_IMG = [
   ["/images/sr-consult.webp", "A design consultation in the showroom"],
-  ["/images/office-lobby.webp", "The front lounge at the Heritage office in Lacey"],
+  ["/images/hdc-reception.webp", "The Heritage Design Center front desk in Lacey"],
   ["/images/sr-tile.webp", "Tile and stone samples in the showroom"],
 ];
 

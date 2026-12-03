@@ -116,8 +116,8 @@ export const FEATURED: Record<string, Featured> = {
 
 // Stops on the Lacey showroom walk-through.
 export const TOUR = [
-  { t: "Welcome lounge", p: "Come in, grab a seat and get settled. Your designer meets you here before the walk-through.", src: "/images/office-lobby.webp", alt: "The front lounge at the Heritage office in Lacey" },
-  { t: "Kitchen displays", p: "Full kitchens set up so you can open drawers, feel the door finishes and see cabinet lines at real size.", src: "/images/hero-showroom.webp", alt: "Kitchen displays in the Heritage showroom" },
+  { t: "Front desk", p: "Come in, grab a seat and get settled. Your designer meets you here before the walk-through.", src: "/images/hdc-reception.webp", alt: "The Heritage Design Center front desk and waiting chairs" },
+  { t: "Kitchen displays", p: "Full kitchens set up so you can open drawers, feel the door finishes and see cabinet lines at real size.", src: "/images/hdc-showroom-floor.webp", alt: "Full kitchen displays and a waterfall island on the showroom floor" },
   { t: "Cabinet door wall", p: "Door styles, wood species and paint colors side by side, so you can compare them in one place.", src: "/images/sr-door-samples.webp", alt: "Cabinet door samples on the showroom wall" },
   { t: "Tile & stone", p: "Quartz, natural stone and tile samples to pair with your cabinets before anything is ordered.", src: "/images/sr-tile.webp", alt: "Tile and stone samples in the showroom" },
   { t: "Design room", p: "Sit down with your designer, review the 3D renderings on the big screen and finalize every selection.", src: "/images/office-conference.webp", alt: "The design meeting room with a live-edge table and wall screen" },

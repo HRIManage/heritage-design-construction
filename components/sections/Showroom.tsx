@@ -5,7 +5,8 @@ import PhotoDeck from "@/components/ui/PhotoDeck";
 // Swap in real showroom photos here when the pro shoot is done.
 export const SHOWROOM_PHOTOS = [
   { src: "/images/showroom.webp", alt: "Material selection boards with stone, tile and finish samples" },
-  { src: "/images/hero-showroom.webp", alt: "The Heritage Design Center showroom floor with cabinetry, countertop and tile displays" },
+  { src: "/images/hdc-showroom-floor.webp", alt: "The Heritage Design Center showroom floor with full kitchen displays and a waterfall island" },
+  { src: "/images/hdc-reception.webp", alt: "The Heritage Design Center front desk and waiting area" },
   { src: "/images/sr-design-review.webp", alt: "A designer walking a couple through a 3D kitchen rendering" },
   { src: "/images/svc-design.webp", alt: "Planning a kitchen design with a designer" },
   { src: "/images/sr-door-samples.webp", alt: "Cabinet door samples with brass hardware and fabric swatches" },
