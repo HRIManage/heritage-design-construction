@@ -18,7 +18,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title={<>Let&apos;s build <em>something exceptional.</em></>}
         lede="Book a consultation in your home or at our Lacey showroom. Tell us a little about your project and we'll take it from there."
-        image="/images/hero-showroom.webp"
+        image="/images/office-lobby.webp"
         crumbs={[{ label: "Contact", href: "/contact" }]}
         compact
       >
