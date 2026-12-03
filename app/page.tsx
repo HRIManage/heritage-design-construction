@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Hero, { TrustBand } from "@/components/sections/Hero";
+import DesignBuild from "@/components/sections/DesignBuild";
 import Services from "@/components/sections/Services";
 import Programs from "@/components/sections/Programs";
 import HomePortfolio from "@/components/sections/HomePortfolio";
@@ -19,6 +20,7 @@ export default function Home() {
       {/* the rest of the page rises over the pinned hero as one continuous panel */}
       <div className="home-story">
         <TrustBand />
+        <DesignBuild />
         <Services />
         <Programs />
         <HomePortfolio />
