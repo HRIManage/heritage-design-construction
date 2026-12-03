@@ -11,6 +11,7 @@ import MenuSheet from "@/components/sections/MenuSheet";
 import MobileBar from "@/components/MobileBar";
 import Footer from "@/components/sections/Footer";
 import SiteEffects from "@/components/SiteEffects";
+import SmoothScroll from "@/components/SmoothScroll";
 import JsonLd from "@/components/ui/JsonLd";
 import { BASE_URL, CITIES, SAME_AS, SITE } from "@/lib/site";
 
@@ -55,6 +56,7 @@ export default function RootLayout({
         <Footer />
         <MobileBar />
         <SiteEffects />
+        <SmoothScroll />
         <JsonLd
           data={{
             "@context": "https://schema.org",

@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 // Homepage overview of the two fixed-schedule programs. The full detail lives on each program page.
-const PROGRAMS = [
+export const PROGRAMS = [
   {
     href: "/services/remodeling-services/kitchen-remodeling/10-day-kitchen-program",
     n: "10",
