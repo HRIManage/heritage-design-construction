@@ -60,7 +60,7 @@ export default function RootLayout({
             name: SITE.name,
             url: BASE_URL,
             logo: `${BASE_URL}/brand/heritage-logo.webp`,
-            image: `${BASE_URL}/images/hero-showroom.webp`,
+            image: `${BASE_URL}/images/sr-wide.webp`,
             hasMap: SITE.directions,
             openingHoursSpecification: [
               { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "17:30" },
