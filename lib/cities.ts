@@ -238,7 +238,7 @@ export const CITY_PAGES: CityPage[] = [
     county: "Pierce County",
     driveTime: "about 30 minutes",
     permits: "City of University Place",
-    hero: "/images/kitchens.webp",
+    hero: "/images/sr-range.webp",
     ba: "bath",
     title: ["Remodeling in University Place,", "designed and built."],
     why: ["A better way", "to remodel in University Place."],
@@ -538,7 +538,7 @@ export const CITY_PAGES: CityPage[] = [
     county: "Pierce County",
     driveTime: "about 45 minutes",  // estimated, confirm
     permits: "Pierce County (unincorporated area)",
-    hero: "/images/kitchens.webp",
+    hero: "/images/sr-wetbar.webp",
     ba: "bath",
     title: ["Remodeling in Graham,", "designed and built."],
     why: ["A better way", "to remodel in Graham."],

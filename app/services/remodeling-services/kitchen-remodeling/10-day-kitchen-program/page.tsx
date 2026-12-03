@@ -350,7 +350,7 @@ export default function TenDayPage() {
         eyebrow="Custom kitchens"
         title={<>When the layout <em>needs to change.</em></>}
         text="Moving walls, plumbing or appliances, or designing something entirely your own, calls for our custom kitchen remodel. Same team, same showroom, designed from the ground up."
-        image="/images/svc-remodel.webp"
+        image="/images/sr-lectus.webp"
         imageAlt="A custom kitchen designed by Heritage Design & Construction"
         flip
       >

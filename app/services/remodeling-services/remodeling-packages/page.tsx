@@ -20,7 +20,7 @@ const PACKAGES = [
     title: <>A new kitchen <em>in 10 business days.</em></>,
     text: "Same layout, no months of disruption. A complete kitchen for qualified same-layout projects, planned up front so the install runs on a fixed schedule.",
     rows: ["Keeps your existing layout", "Finishes chosen in our showroom", <>Pricing: <span className="tbd">[to confirm]</span></>],
-    image: "/images/kitchens.webp",
+    image: "/images/sr-lectus.webp",
     alt: "A finished kitchen from the 10-Day Kitchen Program",
     href: `${R}/kitchen-remodeling/10-day-kitchen-program`,
     cta: "10-Day Kitchen Program",
