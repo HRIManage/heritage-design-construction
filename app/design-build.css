@@ -1,0 +1,24 @@
+/* Homepage "Design + Build" statement (components/sections/DesignBuild.tsx).
+   --p (0→1) is set from scroll: the words slide in from the edges and the cross turns into place. */
+.db{--p:1;overflow:clip;height:220vh;height:220svh}
+.db-pin{position:sticky;top:0;height:100vh;height:100svh;display:grid;align-items:center}
+.db-row{margin:0 auto;max-width:1440px;padding-inline:var(--gutter) var(--gutterR);display:flex;align-items:center;justify-content:center;gap:clamp(18px,4.5vw,72px);font-size:clamp(56px,11vw,176px);line-height:1;color:var(--ink)}
+.db-word{display:block;white-space:nowrap;will-change:transform,opacity;opacity:calc(.1 + .9 * var(--p))}
+.db-left{transform:translateX(calc((1 - var(--p)) * -70%))}
+.db-right{transform:translateX(calc((1 - var(--p)) * 70%))}
+.db-serif{font-family:var(--display);font-style:italic;font-weight:400;letter-spacing:-.025em;padding-bottom:.12em}
+.db-sans{font-family:var(--body);font-weight:400;letter-spacing:-.02em}
+
+/* chrome cross: four arms with an open centre */
+.db-cross{position:relative;flex:none;width:.56em;height:.56em;transform:rotate(calc((1 - var(--p)) * -360deg)) scale(calc(.5 + .5 * var(--p)))}
+.db-cross i{position:absolute;background:var(--chrome)}
+.db-cross i:nth-child(1),.db-cross i:nth-child(2){top:50%;height:14%;width:38%;margin-top:-7%}
+.db-cross i:nth-child(1){left:0}
+.db-cross i:nth-child(2){right:0}
+.db-cross i:nth-child(3),.db-cross i:nth-child(4){left:50%;width:14%;height:38%;margin-left:-7%;background:linear-gradient(180deg,#6f7277,#e9e9ea 50%,#8a8d91)}
+.db-cross i:nth-child(3){top:0}
+.db-cross i:nth-child(4){bottom:0}
+
+.db .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:560px){.db-row{font-size:15vw;gap:4vw}}
+@media (prefers-reduced-motion:reduce){.db{--p:1 !important;height:auto}.db-pin{position:static;height:auto;padding-block:clamp(56px,8vw,112px)}}
