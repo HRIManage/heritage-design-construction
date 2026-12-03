@@ -17,6 +17,7 @@ import ShowroomTour from "@/components/ui/ShowroomTour";
 import { CityHero, OlympiaFeature, TacomaFeature, UpFeature } from "@/components/sections/CityFeatured";
 import { reviewsFor } from "@/lib/reviews";
 import { BASE_URL, SITE } from "@/lib/site";
+import "@/app/showroom-landing.css";
 
 type Props = { params: Promise<{ city: string }> };
 
@@ -372,7 +373,7 @@ export default async function CityPage({ params }: Props) {
                 <div className="eyebrow">Walk through the showroom</div>
                 <h2 className="h2">Walk the showroom <em>from home.</em></h2>
               </div>
-              <p>Step through the showroom in 3D, watch the video tour, or click through each stop from the front door to final selections. This is where every Heritage remodel is planned.</p>
+              <p>Step through the showroom in 3D, watch the video tour, or scroll through each stop from the front door to final selections. This is where every Heritage remodel is planned.</p>
             </div>
             <ShowroomTour stops={TOUR} tourUrl={SITE.tourUrl || undefined} tourVideo={SITE.tourVideo || undefined} />
           </div>
@@ -425,7 +426,7 @@ export default async function CityPage({ params }: Props) {
   if (L === 1 || L === 3) trust.unshift(trust.pop()!);
 
   return (
-    <div className="city-pop">
+    <div className={home ? "city-pop city-lux" : "city-pop"}>
       {D && f?.heroImg ? (
         <CityHero design={D} eyebrow={`${c.name}, WA · ${c.county}`} title={<>{c.title[0]} <em>{c.title[1]}</em></>}
           lede={c.lede} image={f.heroImg.src} alt={f.heroImg.alt} url={url} name={c.name}>

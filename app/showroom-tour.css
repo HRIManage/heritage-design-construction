@@ -1,0 +1,58 @@
+/* Lacey showroom photo tour (components/ui/ShowroomTour.tsx).
+   In the photo tour the block is several screens tall and its content stays pinned while you scroll;
+   the scroll position picks the stop. --tp (0 to 1) is the scroll progress through the tour. */
+.tour-scroll{--tp:0;--hdrh:90px;position:relative}
+.tour-scroll.is-scroll{height:calc(100vh + var(--n) * 55vh);height:calc(100svh + var(--n) * 55svh)}
+.is-scroll .tour-pin{position:sticky;top:0;height:100vh;height:100svh;display:grid;align-content:center;padding-top:var(--hdrh)}
+.is-scroll .tour{row-gap:clamp(18px,2.4vw,32px)}
+.is-scroll .tour-stage{aspect-ratio:auto;height:min(calc(100svh - var(--hdrh) - 120px),36vw,620px)}
+.is-scroll .tour-stops{align-self:center}
+
+/* photos cross-fade; the next one settles in from a slight zoom */
+.tour-scroll .tour-stage figure{transition:opacity .8s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.tour-scroll .tour-stage figure.past{transform:scale(1)}
+
+/* stop counter, bottom left of the photo */
+.tour-count{position:absolute;left:0;bottom:0;z-index:2;display:flex;align-items:baseline;gap:6px;padding:14px 20px;background:rgba(10,11,12,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:rgba(242,240,236,.7);font-size:13px;letter-spacing:.16em}
+.tour-count b{font-weight:600;color:#fff}
+.tour-count span{margin-left:14px;padding-left:14px;border-left:1px solid rgba(242,240,236,.3);color:#fff;text-transform:uppercase}
+
+/* "scroll" cue, fades once the walk starts */
+.tour-hint{position:absolute;right:16px;top:16px;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(10,11,12,.7);color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;transition:opacity .5s}
+.tour-hint.gone{opacity:0}
+.tour-hint i{position:relative;width:1px;height:18px;background:rgba(255,255,255,.35);overflow:hidden}
+.tour-hint i::after{content:"";position:absolute;left:0;top:-8px;width:1px;height:8px;background:#fff;animation:tourcue 1.6s ease-in-out infinite}
+@keyframes tourcue{to{top:18px}}
+
+/* chrome progress line along the bottom of the photo */
+.tour-line{position:absolute;left:0;right:0;bottom:0;z-index:3;height:3px;background:linear-gradient(90deg,#8d9095,#f4f5f6 50%,#8d9095);transform-origin:left;transform:scaleX(var(--tp))}
+
+/* stop list: the active stop gets a chrome rule on its left */
+.tour-scroll .tour-stops li{position:relative}
+.tour-scroll .tour-stops li::before{content:"";position:absolute;left:-18px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#8d9095,#e9eaec,#8d9095);transform:scaleY(0);transform-origin:top;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.tour-scroll .tour-stops li.on::before{transform:scaleY(1)}
+.tour-scroll .tour-stops button{padding:16px 0}
+.tour-scroll .tour-stops p{margin-top:-6px;margin-bottom:16px}
+
+@media (max-width:860px){
+  .tour-scroll{--hdrh:70px}
+  .tour-scroll.is-scroll{height:calc(100vh + var(--n) * 45vh);height:calc(100svh + var(--n) * 45svh)}
+  .is-scroll .tour{row-gap:16px}
+  .is-scroll .tour-stage{height:min(75vw,calc(100svh - var(--hdrh) - 300px));min-height:220px}
+  .tour-tabs{flex-wrap:nowrap;justify-content:space-between}
+  .tour-tabs button{padding:12px 0;font-size:11.5px;letter-spacing:.1em;white-space:nowrap}
+  /* on phones only the current stop shows under the photo */
+  .is-scroll .tour-stops{border-top:0}
+  .is-scroll .tour-stops li{display:none;border-bottom:0}
+  .is-scroll .tour-stops li.on{display:block}
+  .tour-scroll .tour-stops li::before{display:none}
+  .is-scroll .tour-stops button{padding:0 0 8px;pointer-events:none}
+  .is-scroll .tour-stops p{margin:0}
+  .tour-count{padding:10px 14px;font-size:12px}
+  .tour-count span{display:none}
+  .tour-hint{right:10px;top:10px;padding:8px 10px;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){
+  .tour-scroll .tour-stage figure{transition:opacity .3s}
+  .tour-hint i::after{animation:none}
+}
