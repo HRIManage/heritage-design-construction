@@ -1,17 +1,26 @@
 import Image from "next/image";
 import { SITE } from "@/lib/site";
+import { SHOWROOM_PHOTOS } from "@/components/sections/Showroom";
 
 // The showroom in the sister site's "Visit the Design Center" layout: the invitation and visit details up top,
 // then full-screen showroom photos that stack over each other as you scroll (each one sticks, the next slides over).
-const ROOMS = [
-  { src: "/images/hdc-showroom-floor.webp", label: "Showroom floor", alt: "The Heritage Design Center showroom floor with full kitchen displays and a waterfall island" },
-  { src: "/images/sr-lectus.webp", label: "Lectus kitchen", alt: "A Lectus kitchen display in sage green and dark wood" },
-  { src: "/images/sr-showplace.webp", label: "Showplace kitchen", alt: "A Showplace kitchen display with a waterfall island" },
-  { src: "/images/sr-wetbar.webp", label: "Walnut wet bar", alt: "A walnut wet bar display with wine storage" },
-  { src: "/images/sr-vanity.webp", label: "Bath vanity", alt: "A white oak double vanity display" },
-  { src: "/images/sr-showers.webp", label: "Shower displays", alt: "Two walk-in shower displays" },
-  { src: "/images/hdc-reception.webp", label: "Front desk", alt: "The Heritage Design Center front desk and waiting area" },
-];
+// Photos come from SHOWROOM_PHOTOS (components/sections/Showroom.tsx), the one list the photo updates edit,
+// so new showroom photos appear here automatically. LABELS names the ones we know; others use a short label.
+const LABELS: Record<string, string> = {
+  "/images/hdc-showroom-floor.webp": "Showroom floor",
+  "/images/sr-wide.webp": "Kitchen displays",
+  "/images/sr-showplace.webp": "Showplace kitchen",
+  "/images/sr-waterfall-island.webp": "Waterfall island",
+  "/images/sr-sage-walnut.webp": "Sage & walnut",
+  "/images/sr-lectus.webp": "Lectus kitchen",
+  "/images/sr-showers.webp": "Shower displays",
+  "/images/sr-vanity.webp": "Bath vanity",
+  "/images/sr-slab-tub.webp": "Slabs & tub",
+  "/images/sr-wetbar.webp": "Walnut wet bar",
+  "/images/sr-pantry.webp": "Oak pantry",
+  "/images/hdc-reception.webp": "Front desk",
+};
+const ROOMS = SHOWROOM_PHOTOS.map((p) => ({ ...p, label: LABELS[p.src] ?? "Showroom" }));
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
