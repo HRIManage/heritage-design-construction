@@ -47,7 +47,7 @@ export default function CommercialPage() {
           { title: "Build", text: "Construction managed and built by our own team." },
         ]}
       />
-      <Gallery eyebrow="Projects" title={<>Commercial <em>work.</em></>} labels={["Finished office or retail interior", "Restaurant or clinic build-out", "Crew on a commercial job site"]} />
+      <Gallery eyebrow="Projects" title={<>Commercial <em>work.</em></>} photos={[{ src: "/images/office-lobby-2.webp", alt: "Office lobby with slat walls, glass offices and polished concrete floors" }, { src: "/images/office-conference.webp", alt: "Glass-walled conference room with a live-edge table" }, { src: "/images/hdc-reception.webp", alt: "Reception desk with a backlit onyx front and a waiting area" }]} />
       <Faq
         title={<>Commercial <em>questions.</em></>}
         items={[

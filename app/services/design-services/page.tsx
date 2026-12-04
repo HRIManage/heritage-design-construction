@@ -4,6 +4,7 @@ import PageHero from "@/components/ui/PageHero";
 import Icon from "@/components/ui/Icon";
 import JsonLd from "@/components/ui/JsonLd";
 import Showroom from "@/components/sections/Showroom";
+import { Gallery } from "@/components/ui/Blocks";
 import Contact from "@/components/sections/Contact";
 import { SITE } from "@/lib/site";
 
@@ -60,6 +61,7 @@ export default function DesignPage() {
         </div>
       </section>
 
+      <Gallery eyebrow="Finishes up close" title={<>Every detail, <em>chosen with you.</em></>} photos={[{ src: "/images/sr-sage-walnut.webp", alt: "Sage green uppers over walnut base cabinets with a quartz top" }, { src: "/images/sr-wine-bar.webp", alt: "A walnut wine bar with a brass faucet and quartz backsplash" }, { src: "/images/sr-range.webp", alt: "A white oak kitchen display with a black range hood" }]} />
       <Showroom />
       <Contact title={<>Let’s design it <em>together.</em></>} />
 
