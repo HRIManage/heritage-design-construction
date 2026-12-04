@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import JsonLd from "@/components/ui/JsonLd";
-import { SHOWROOM_PHOTOS } from "@/components/sections/Showroom";
+import ShowroomStack from "@/components/sections/ShowroomStack";
+import Collections from "@/components/sections/Collections";
+import LuxMotion from "@/components/home/LuxMotion";
+import { COLLECTIONS } from "@/lib/collections";
 import Brands from "@/components/sections/Brands";
 import Contact from "@/components/sections/Contact";
 import { BASE_URL, SITE } from "@/lib/site";
@@ -26,58 +29,6 @@ const VISIT = [
   { t: "Book a time", p: "Pick a time that suits you. Weekdays, or Saturday by appointment." },
   { t: "Walk the showroom", p: "A designer walks you through cabinetry, stone, tile, fixtures and hardware for your project." },
   { t: "Leave with a plan", p: "Go home with your selections started and a clear next step for your remodel." },
-];
-
-// Brands and links from heritagedesignctr.com/collections.
-const CATALOG: { t: string; p: string; brands: { n: string; d: string; url: string }[]; note?: string }[] = [
-  {
-    t: "Cabinetry",
-    p: "Four cabinet lines, each at a different price point and lead time.",
-    brands: [
-      { n: "KCD Cabinetry", d: "Stock to semi-custom", url: "https://www.kcdus.com/" },
-      { n: "Lectus Cabinetry", d: "Semi-custom, fast lead times", url: "https://www.lectuscabinets.com/" },
-      { n: "Merit Cabinetry", d: "Custom and fully custom", url: "https://www.merit-kitchens.com/custom-kitchen-cabinetry/" },
-      { n: "Showplace Cabinetry", d: "Premium custom", url: "https://showplacecabinetry.com/" },
-    ],
-  },
-  {
-    t: "Countertops",
-    p: "Engineered quartz, natural stone and wood, all at full scale.",
-    brands: [
-      { n: "MSI Surfaces", d: "Quartz, marble, quartzite and granite", url: "https://www.msisurfaces.com/" },
-      { n: "Cambria", d: "American-made quartz", url: "https://www.cambriausa.com/" },
-      { n: "Caesarstone", d: "Premium quartz, 40+ colors", url: "https://www.caesarstoneus.com" },
-      { n: "Vicostone", d: "Engineered quartz with a natural look", url: "https://us.vicostone.com/" },
-      { n: "J. Aaron Wood Countertops", d: "Custom butcher block and hardwood", url: "https://www.jaaronwoodcountertops.com/" },
-    ],
-  },
-  {
-    t: "Tile & stone",
-    p: "Floor, wall and backsplash tile alongside natural stone.",
-    brands: [
-      { n: "MSI Surfaces", d: "Ceramic, porcelain, natural stone and mosaic", url: "https://www.msisurfaces.com/" },
-    ],
-  },
-  {
-    t: "Flooring",
-    p: "[Flooring description]",
-    brands: [],
-    note: "[Flooring brands and links]",
-  },
-  {
-    t: "Fixtures & hardware",
-    p: "Pulls, knobs and finishing details to complete the look.",
-    brands: [
-      { n: "Top Knobs", d: "3,000+ styles in 15+ finishes", url: "https://www.topknobs.com/" },
-      { n: "Jeffrey Alexander", d: "Decorative hardware and bath accessories", url: "https://jeffrey-alexander-hardware.com/" },
-    ],
-  },
-  {
-    t: "Shower & bath",
-    p: "Shower systems, freestanding tubs, vanities, surround tile, heated floors and frameless glass.",
-    brands: [],
-    note: "Ask a designer to walk you through the shower and bath options on display.",
-  },
 ];
 
 export default function ShowroomPage() {
@@ -137,21 +88,21 @@ export default function ShowroomPage() {
         </div>
       </section>
 
-      <section className="band bg-graph srg" aria-label="Inside the showroom">
-        <div className="wrap">
-          <div className="srg-head">
-            <div className="eyebrow">Inside the showroom</div>
-            <h2 className="h2">Walk through <em>the floor.</em></h2>
-          </div>
-          <div className="srg-grid">
-            {SHOWROOM_PHOTOS.map((p, i) => (
-              <figure key={p.src} className={`srg-${i}`}>
-                <Image src={p.src} alt={p.alt} fill sizes="(max-width: 860px) 100vw, 40vw" />
-              </figure>
-            ))}
-          </div>
+      <section className="bg-graph srg srg-stack" aria-label="Inside the showroom">
+        <div className="wrap srg-head lx-rv">
+          <div className="eyebrow">Inside the showroom</div>
+          <h2 className="h2">Walk through <em>the floor.</em></h2>
         </div>
+        <ShowroomStack tone="dark" />
       </section>
+
+      <Collections
+        eyebrow="The collections"
+        title={<>Everything you choose, <em>in one room.</em></>}
+        text="Six collections on display at full scale. Tap one to see the brands we carry for it."
+        linkBase=""
+        tone="light"
+      />
 
       <section className="band bg-off on-light">
         <div className="wrap">
@@ -163,8 +114,8 @@ export default function ShowroomPage() {
             <p className="ed-aside">Heritage Design &amp; Construction clients make every selection here. Tap a brand to browse its full line, then see it in person at the showroom.</p>
           </div>
           <ol className="cat">
-            {CATALOG.map((c, i) => (
-              <li key={c.t}>
+            {COLLECTIONS.map((c, i) => (
+              <li key={c.id} id={`cat-${c.id}`}>
                 <div className="cat-head">
                   <span className="rn">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{c.t}</h3>
@@ -228,6 +179,7 @@ export default function ShowroomPage() {
       </section>
 
       <Brands />
+      <LuxMotion />
       <Contact title={<>Come see it <em>in person.</em></>} text="Book a complimentary showroom visit and walk through every finish with a designer." photo={{ src: "/images/sr-consult.webp", alt: "Designers going over a material board with a client" }} />
     </>
   );
