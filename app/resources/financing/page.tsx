@@ -68,7 +68,7 @@ export default function FinancingPage() {
             <h2 className="h2">Home renovation <em>financing.</em></h2>
             <p className="td-note">The most common ways homeowners fund a remodel. We&apos;re happy to talk through them at your consultation.</p>
             <figure className="reasons-fig">
-              <div className="fig-clip"><img src="/images/showroom.webp" alt="Material samples at Heritage Design Center" loading="lazy" /></div>
+              <div className="fig-clip"><img src="/images/sr-slab-tub.webp" alt="Quartz slab samples and a tub display at Heritage Design Center" loading="lazy" /></div>
             </figure>
           </div>
           <ol className="reasons-list fin-list">

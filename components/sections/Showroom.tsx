@@ -7,6 +7,8 @@ export const SHOWROOM_PHOTOS = [
   { src: "/images/hdc-showroom-floor.webp", alt: "The Heritage Design Center showroom floor with full kitchen displays and a waterfall island" },
   { src: "/images/sr-wide.webp", alt: "Lectus and Showplace kitchen displays across the showroom" },
   { src: "/images/sr-showplace.webp", alt: "A Showplace kitchen display with a waterfall island and brass stools" },
+  { src: "/images/sr-waterfall-island.webp", alt: "A waterfall quartz island with white oak cabinetry" },
+  { src: "/images/sr-sage-walnut.webp", alt: "Sage green and walnut cabinetry with a quartz top" },
   { src: "/images/sr-lectus.webp", alt: "A Lectus kitchen display in sage green and dark wood" },
   { src: "/images/sr-showers.webp", alt: "Two walk-in shower displays in brass and matte black" },
   { src: "/images/sr-vanity.webp", alt: "A white oak double vanity display with brass mirrors" },

@@ -65,7 +65,7 @@ const SERVICES: { t: string; href: string; img: string; p: [string, string, stri
     "A bigger kitchen, a new suite, or a backyard cottage.",
     "Space for family, guests or rental income, designed to fit your lot.",
   ] },
-  { t: "Design services", img: "/images/svc-design.webp", href: "/services/design-services", p: [
+  { t: "Design services", img: "/images/office-conference.webp", href: "/services/design-services", p: [
     "Plans, 3D renderings and every selection in one place.",
     "See your remodel in 3D before any work begins.",
     "Measured plans, renderings and a full selections list.",
@@ -93,7 +93,7 @@ const WHY_IMG = [
   ["/images/office-conference.webp", "The design meeting room at the Lacey office"],
   ["/images/sr-showplace.webp", "A Showplace kitchen display in the showroom"],
   ["/images/sr-showers.webp", "Shower displays in the showroom"],
-  ["/images/svc-design.webp", "Design drawings and material samples"],
+  ["/images/sr-wetbar.webp", "A walnut wet bar display in the showroom"],
 ];
 const VISIT_IMG = [
   ["/images/sr-consult.webp", "A design consultation in the showroom"],

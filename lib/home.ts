@@ -4,7 +4,7 @@
 // behind a pair of glass doors. To use real footage, export it as numbered WebP frames
 // (see scripts/make-hero-frames.sh), set `frames` to how many there are and `doors` to false.
 export const WALK = {
-  poster: "/images/sr-wide.webp",
+  poster: "/images/hdc-exterior.webp",
   frames: 0,
   dir: "/images/walk",
   phoneDir: "/images/walk-sm",

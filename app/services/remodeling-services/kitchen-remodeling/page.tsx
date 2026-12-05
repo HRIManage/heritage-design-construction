@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
-import { Cards, Faq, Steps, Tbd, Intro } from "@/components/ui/Blocks";
+import { Cards, Faq, Steps, Tbd, Intro, Gallery } from "@/components/ui/Blocks";
 import Kitchens from "@/components/sections/Kitchens";
 import KitchenOptions from "@/components/sections/KitchenOptions";
 import Portfolio from "@/components/sections/Portfolio";
@@ -56,6 +56,7 @@ export default function KitchenRemodelingPage() {
         ]}
       />
       <Brands />
+      <Gallery eyebrow="In our showroom" title={<>See it <em>in person.</em></>} photos={[{ src: "/images/sr-waterfall-island.webp", alt: "A waterfall quartz island with white oak cabinetry in the Lacey showroom" }, { src: "/images/sr-showplace-island.webp", alt: "A Showplace kitchen display with a black island and brass stools" }, { src: "/images/sr-island-detail.webp", alt: "Close-up of a waterfall quartz edge and black island cabinetry" }]} />
       <Portfolio />
       <Intro eyebrow="Investment" title={<>What a custom kitchen <em>costs.</em></>}>
         <p><Tbd>[Typical custom kitchen price range, or a note that every quote is tailored.]</Tbd></p>
