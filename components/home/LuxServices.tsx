@@ -7,7 +7,7 @@ const CARDS = [
   { t: "Kitchens", p: "Custom kitchens, the 10-Day Kitchen Program and cabinet refacing.", img: "/images/sr-showplace.webp", href: "/services/remodeling-services/kitchen-remodeling", tag: "Residential" },
   { t: "Bathrooms", p: "Primary suites, Fast Bath conversions and spa-style showers.", img: "/images/sr-showers.webp", href: "/services/remodeling-services/bathroom-remodeling", tag: "Residential" },
   { t: "Whole home & ADU", p: "Whole-home remodels, additions and ADUs, designed and built by one team.", img: "/images/wh-open-plan.webp", href: "/services/remodeling-services/whole-home-remodeling", tag: "Residential" },
-  { t: "Commercial", p: "New builds and commercial construction. Our team built the Lacey building our showroom calls home.", img: "/images/hdc-exterior.webp", href: "/services/construction-services/commercial-construction", tag: "New & commercial" },
+  { t: "Commercial", p: "New builds and commercial construction. Our team built the Lacey building our showroom calls home.", img: "/images/hdc-building.webp", href: "/services/construction-services/commercial-construction", tag: "New & commercial", pos: "70% 60%" },
   { t: "Tenant improvements", p: "Build-outs for offices, lobbies and storefronts across the South Sound.", img: "/images/office-lobby.webp", href: "/services/construction-services/commercial-construction/tenant-improvements-ti", tag: "New & commercial" },
   { t: "Design", p: "Space planning, 3D renderings and every selection made with a designer in our Lacey showroom.", img: "/images/hdc-showroom-floor.webp", href: "/services/design-services", tag: "Showroom" },
 ];
@@ -30,7 +30,7 @@ export default function LuxServices() {
         {CARDS.map((c, i) => (
           <li key={c.t} className="lxs-card lx-clip" style={{ "--i": i } as React.CSSProperties}>
             <a href={c.href}>
-              <Image src={c.img} alt="" fill sizes="(max-width: 860px) 100vw, 40vw" />
+              <Image src={c.img} alt="" fill sizes="(max-width: 860px) 100vw, 40vw" style={"pos" in c ? { objectPosition: c.pos } : undefined} />
               <span className="lxs-shade" aria-hidden="true"></span>
               <span className="lxs-bar" aria-hidden="true"></span>
               <span className="lxs-copy">
