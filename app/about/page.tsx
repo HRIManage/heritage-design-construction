@@ -5,6 +5,7 @@ import Icon from "@/components/ui/Icon";
 import Why from "@/components/sections/Why";
 import Stories from "@/components/sections/Stories";
 import Contact from "@/components/sections/Contact";
+import ShowroomZoom from "@/components/sections/ShowroomZoom";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/about" },
@@ -19,7 +20,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Heritage"
         title={<>Family owned. <em>Built to last.</em></>}
-        image="/images/about-team.webp"
+        image="/images/hdc-exterior.webp"
         lede="A design-build house in Lacey, Washington. We design your project, supply the materials from our own showroom and build it with our own team, for homes and businesses across the South Sound."
        
         crumbs={[{ label: "About", href: "/about" }]}
@@ -92,6 +93,7 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <ShowroomZoom eyebrow="Heritage Design Center" title={<>Our showroom, <em>built by our team.</em></>} />
       <Stories />
       <Contact />
     </>

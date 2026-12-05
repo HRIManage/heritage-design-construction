@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
-import Portfolio from "@/components/sections/Portfolio";
+import ProjectGallery from "@/components/sections/ProjectGallery";
 import Stories from "@/components/sections/Stories";
 import Contact from "@/components/sections/Contact";
 
@@ -24,7 +24,7 @@ export default function PortfolioPage() {
       >
         <Link className="btn btn-chrome" href="/contact">Start your project →</Link>
       </PageHero>
-      <Portfolio />
+      <ProjectGallery />
       <Stories />
       <Contact title={<>Like what you see? <em>Let’s build yours.</em></>} />
     </>

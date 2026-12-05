@@ -1,31 +1,34 @@
 import type { Metadata } from "next";
-import Hero, { TrustBand } from "@/components/sections/Hero";
+import { TrustBand } from "@/components/sections/Hero";
 import DesignBuild from "@/components/sections/DesignBuild";
-import Services from "@/components/sections/Services";
-import Programs from "@/components/sections/Programs";
-import HomePortfolio from "@/components/sections/HomePortfolio";
-import WhyReviews from "@/components/sections/WhyReviews";
-import Showroom from "@/components/sections/Showroom";
 import ServiceAreas from "@/components/sections/ServiceAreas";
 import Contact from "@/components/sections/Contact";
+import LuxHero from "@/components/home/LuxHero";
+import LuxServices from "@/components/home/LuxServices";
+import LuxPrograms from "@/components/home/LuxPrograms";
+import LuxWork from "@/components/home/LuxWork";
+import LuxWhy from "@/components/home/LuxWhy";
+import LuxShowroom from "@/components/home/LuxShowroom";
+import "./lux-home.css";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+// Homepage sections follow the sister site's (heritagedesignctr.com) layouts and motion, in HDC's own
+// silver/charcoal colors and with HDC's copy. Styles: app/lux-home.css, motion: components/SiteMotion.tsx.
 export default function Home() {
   return (
-    <>
-      <Hero />
-      {/* the rest of the page rises over the pinned hero as one continuous panel */}
+    <div className="lx">
+      <LuxHero />
       <div className="home-story">
         <TrustBand />
         <DesignBuild />
-        <Services />
-        <Programs />
-        <HomePortfolio />
-        <WhyReviews />
-        <Showroom extras />
+        <LuxServices />
+        <LuxPrograms />
+        <LuxWork />
+        <LuxWhy />
+        <LuxShowroom />
         <ServiceAreas />
         <Contact
           backdrop={{
@@ -34,6 +37,6 @@ export default function Home() {
           }}
         />
       </div>
-    </>
+    </div>
   );
 }

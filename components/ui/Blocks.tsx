@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Icon from "@/components/ui/Icon";
 import JsonLd from "@/components/ui/JsonLd";
 import Linkify from "@/components/ui/Linkify";
+import GalleryGrid from "@/components/ui/GalleryGrid";
 
 // Building blocks for the inner pages, so each page is a short list of sections.
 // Anything in [square brackets] is a placeholder for the owner to fill in.
@@ -245,18 +246,18 @@ export function Gallery({
     <section className={bgClass(bg)}>
       <div className="wrap">
         <Head eyebrow={eyebrow} title={title} />
-        <div className="cards">
-          {photos
-            ? photos.map((p) => (
-                <div className="sphoto gal-ph" role="img" aria-label={p.alt} key={p.src} style={{ backgroundImage: `url(${p.src})` }} />
-              ))
-            : (labels ?? []).map((l, i) => (
-                <div className="ph shot" style={{ aspectRatio: "4/3" }} key={i}>
-                  <small>Photo to come</small>
-                  {l}
-                </div>
-              ))}
-        </div>
+        {photos ? (
+          <GalleryGrid photos={photos} cols={photos.length % 2 === 0 && photos.length < 6 ? 2 : 3} />
+        ) : (
+          <div className="cards">
+            {(labels ?? []).map((l, i) => (
+              <div className="ph shot" style={{ aspectRatio: "4/3" }} key={i}>
+                <small>Photo to come</small>
+                {l}
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );
