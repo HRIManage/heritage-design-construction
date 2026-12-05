@@ -45,7 +45,7 @@ export default function TiPage() {
           { title: "Build-out", text: "Our team builds the space. [Typical timeline to confirm.]" },
         ]}
       />
-      <Gallery eyebrow="Projects" title={<>Recent <em>build-outs.</em></>} labels={["Empty suite before the build-out", "Framing and finishes in progress", "Finished suite, ready to open"]} />
+      <Gallery eyebrow="Projects" title={<>Recent <em>build-outs.</em></>} photos={[{ src: "/images/office-lobby.webp", alt: "A finished office suite lounge with slat walls and polished concrete" }, { src: "/images/office-conference.webp", alt: "A glass-walled conference room in a finished build-out" }, { src: "/images/office-lobby-2.webp", alt: "A finished lobby with glass offices and polished concrete floors" }]} />
       <Faq
         title={<>TI <em>questions.</em></>}
         items={[

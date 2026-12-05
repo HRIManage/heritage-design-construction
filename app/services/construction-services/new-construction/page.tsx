@@ -44,7 +44,7 @@ export default function NewConstructionPage() {
           { title: "Build", text: "Construction managed and built by our own team." },
         ]}
       />
-      <Gallery eyebrow="Projects" title={<>New <em>builds.</em></>} labels={["Finished new home exterior", "New build interior", "Crew on a new construction site"]} />
+      <Gallery eyebrow="Projects" title={<>New <em>builds.</em></>} photos={[{ src: "/images/hdc-building.webp", alt: "The Lacey building our team built from the ground up" }, { src: "/images/office-lobby-2.webp", alt: "Inside the same building: a lobby with slat walls, glass offices and polished concrete" }, { src: "/images/hdc-showroom-floor.webp", alt: "The showroom floor inside the building our team built" }]} />
       <Faq
         title={<>New construction <em>questions.</em></>}
         items={[

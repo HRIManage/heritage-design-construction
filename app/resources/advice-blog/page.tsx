@@ -9,13 +9,14 @@ export const metadata: Metadata = {
 };
 
 const TOPICS = ["Kitchens", "Bathrooms", "Whole home", "Commercial", "Design"];
+// Photos stand in until each article has its own image.
 const POSTS = [
-  { topic: "Kitchens" },
-  { topic: "Bathrooms" },
-  { topic: "Design" },
-  { topic: "Kitchens" },
-  { topic: "Whole home" },
-  { topic: "Commercial" },
+  { topic: "Kitchens", img: "/images/sc-walnut-detail.webp", alt: "Walnut cabinetry with a quartz countertop" },
+  { topic: "Bathrooms", img: "/images/sc-tile-blue.webp", alt: "Blue vertical wall tile behind a vanity" },
+  { topic: "Design", img: "/images/sc-door-hardware.webp", alt: "Cabinet door samples with brass and black hardware" },
+  { topic: "Kitchens", img: "/images/pf-whistler.webp", alt: "A bright open kitchen with a long quartz island" },
+  { topic: "Whole home", img: "/images/wh-open-plan.webp", alt: "An open kitchen and living space" },
+  { topic: "Commercial", img: "/images/hdc-building.webp", alt: "The Lacey building our team built" },
 ];
 
 export default function BlogPage() {
@@ -39,7 +40,7 @@ export default function BlogPage() {
           <div className="posts">
             {POSTS.map((p, i) => (
               <article key={i}>
-                <div className="ph">Article image</div>
+                <div className="post-img fig-clip"><img src={p.img} alt={p.alt} loading="lazy" /></div>
                 <span className="num">{p.topic} · [X] min read</span>
                 <h3>[Article title]</h3>
                 <p>[One-sentence summary of the article.]</p>
