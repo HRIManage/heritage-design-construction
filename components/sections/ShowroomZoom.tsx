@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -27,13 +27,12 @@ export default function ShowroomZoom({
   alt?: string;
 }) {
   const ref = useRef<HTMLElement>(null);
-  const [still, setStill] = useState(false);
 
   useEffect(() => {
     const wrap = ref.current;
     if (!wrap) return;
     if (ScrollTrigger.isTouch === 1 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setStill(true);
+      wrap.classList.add("is-static");
       return;
     }
     const ctx = gsap.context(() => {
@@ -56,7 +55,7 @@ export default function ShowroomZoom({
   }, []);
 
   return (
-    <section className={`zg${still ? " is-static" : ""}`} ref={ref} aria-label={eyebrow}>
+    <section className="zg" ref={ref} aria-label={eyebrow}>
       <div className="zg-sticky">
         {SIDES.map((s) => (
           <figure key={s.src} className={`zg-side ${s.cls}`}>
