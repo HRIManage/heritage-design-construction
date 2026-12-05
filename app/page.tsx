@@ -9,7 +9,6 @@ import LuxPrograms from "@/components/home/LuxPrograms";
 import LuxWork from "@/components/home/LuxWork";
 import LuxWhy from "@/components/home/LuxWhy";
 import LuxShowroom from "@/components/home/LuxShowroom";
-import LuxMotion from "@/components/home/LuxMotion";
 import "./lux-home.css";
 
 export const metadata: Metadata = {
@@ -17,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 // Homepage sections follow the sister site's (heritagedesignctr.com) layouts and motion, in HDC's own
-// silver/charcoal colors and with HDC's copy. Styles: app/lux-home.css, motion: components/home/LuxMotion.tsx.
+// silver/charcoal colors and with HDC's copy. Styles: app/lux-home.css, motion: components/SiteMotion.tsx.
 export default function Home() {
   return (
     <div className="lx">
@@ -38,7 +37,6 @@ export default function Home() {
           }}
         />
       </div>
-      <LuxMotion />
     </div>
   );
 }

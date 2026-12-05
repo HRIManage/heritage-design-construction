@@ -5,6 +5,7 @@ import Icon from "@/components/ui/Icon";
 import Why from "@/components/sections/Why";
 import Stories from "@/components/sections/Stories";
 import Contact from "@/components/sections/Contact";
+import ShowroomZoom from "@/components/sections/ShowroomZoom";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/about" },
@@ -92,6 +93,7 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <ShowroomZoom eyebrow="Heritage Design Center" title={<>Our showroom, <em>built by our team.</em></>} />
       <Stories />
       <Contact />
     </>

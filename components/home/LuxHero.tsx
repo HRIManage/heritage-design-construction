@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 
 // Homepage opener, laid out like the sister site's hero: a label, the brand line, a two-line headline with the
 // silver italic phrase, the intro, two buttons and a frosted "showroom open" note; a card on the right points to
-// commercial construction. The photo drifts with the scroll (components/home/LuxMotion.tsx).
+// commercial construction. The photo drifts with the scroll (components/SiteMotion.tsx).
 export default function LuxHero() {
   return (
     <section className="lxh hero" id="hero">

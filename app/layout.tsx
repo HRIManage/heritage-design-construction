@@ -12,6 +12,7 @@ import MobileBar from "@/components/MobileBar";
 import Footer from "@/components/sections/Footer";
 import SiteEffects from "@/components/SiteEffects";
 import SmoothScroll from "@/components/SmoothScroll";
+import SiteMotion from "@/components/SiteMotion";
 import JsonLd from "@/components/ui/JsonLd";
 import { BASE_URL, CITIES, SAME_AS, SITE } from "@/lib/site";
 
@@ -57,6 +58,7 @@ export default function RootLayout({
         <MobileBar />
         <SiteEffects />
         <SmoothScroll />
+        <SiteMotion />
         <JsonLd
           data={{
             "@context": "https://schema.org",

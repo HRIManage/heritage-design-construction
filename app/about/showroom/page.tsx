@@ -4,7 +4,6 @@ import Image from "next/image";
 import JsonLd from "@/components/ui/JsonLd";
 import ShowroomStack from "@/components/sections/ShowroomStack";
 import Collections from "@/components/sections/Collections";
-import LuxMotion from "@/components/home/LuxMotion";
 import { COLLECTIONS } from "@/lib/collections";
 import Brands from "@/components/sections/Brands";
 import Contact from "@/components/sections/Contact";
@@ -179,7 +178,6 @@ export default function ShowroomPage() {
       </section>
 
       <Brands />
-      <LuxMotion />
       <Contact title={<>Come see it <em>in person.</em></>} text="Book a complimentary showroom visit and walk through every finish with a designer." photo={{ src: "/images/sr-consult.webp", alt: "Designers going over a material board with a client" }} />
     </>
   );

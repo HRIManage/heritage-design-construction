@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Collections from "@/components/sections/Collections";
-import LuxMotion from "@/components/home/LuxMotion";
+import ShowroomZoom from "@/components/sections/ShowroomZoom";
 import PageHero from "@/components/ui/PageHero";
 import Icon from "@/components/ui/Icon";
 import JsonLd from "@/components/ui/JsonLd";
@@ -46,6 +46,8 @@ export default function DesignPage() {
         </div>
       </section>
 
+      <ShowroomZoom eyebrow="Our showroom in Lacey" title={<>Design it where <em>you can see it.</em></>} />
+
       <Collections
         eyebrow="Selections"
         title={<>Choose every finish <em>in person.</em></>}
@@ -72,7 +74,6 @@ export default function DesignPage() {
       <Showroom />
       <Contact title={<>Let’s design it <em>together.</em></>} />
 
-      <LuxMotion />
       <JsonLd
         data={{
           "@context": "https://schema.org",
