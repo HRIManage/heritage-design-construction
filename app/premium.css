@@ -185,3 +185,6 @@ html.lenis{scroll-behavior:auto!important}
 .zg-side.z-3{right:7%;top:12%;width:14vw;height:32vh}.zg-side.z-4{right:10%;top:52%;width:18vw;height:32vh}
 .zg.is-static{height:auto}.zg.is-static .zg-sticky{position:relative;height:80svh}
 .zg.is-static .zg-side{display:none}.zg.is-static .zg-center{clip-path:none}.zg.is-static .zg-text{opacity:1}
+.posts .post-img{position:relative;aspect-ratio:3/2;overflow:hidden;background:#1a1b1c}
+.posts .post-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease-lux)}
+.posts article:hover .post-img img{transform:scale(1.04)}
