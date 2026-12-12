@@ -4,11 +4,19 @@ import { useEffect, useState } from "react";
 import "@/app/intro.css";
 
 // Opening screen shown once per visit before the page is revealed: the "HERITAGE design + build" wordmark in
-// black with a chrome cross, on white. The whole sequence (letters rise, cross turns in, the screen lifts away)
+// chrome on black, with a chrome cross, over a quick run of photos from the sister site (Heritage Design
+// Center). The whole sequence (letters rise, cross turns in, photos cross-fade, the screen lifts away)
 // runs in CSS (app/intro.css), so it still clears without JavaScript. This component only removes the screen
 // once it has lifted, and the inline script in app/layout.tsx skips it for the rest of the visit.
 const WORD = "HERITAGE".split("");
-const TOTAL_MS = 3400; // matches the end of the lift-away animation in app/intro.css
+const TOTAL_MS = 4300; // matches the end of the lift-away animation in app/intro.css
+// Sister-site photos (no logos or signage), shown one after another behind the wordmark.
+const PHOTOS = [
+  "/images/sc-walnut-detail.webp",
+  "/images/pf-whistler.webp",
+  "/images/sc-shower-panels.webp",
+  "/images/pf-marble-bath.webp",
+];
 
 export default function Intro() {
   const [gone, setGone] = useState(false);
@@ -32,6 +40,12 @@ export default function Intro() {
 
   return (
     <div className="intro" aria-hidden="true">
+      <div className="intro-photos">
+        {PHOTOS.map((src, i) => (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img key={src} src={src} alt="" loading="eager" decoding="async" style={{ "--n": i } as React.CSSProperties} />
+        ))}
+      </div>
       <div className="intro-mark">
         <span className="intro-word">
           {WORD.map((ch, i) => (
