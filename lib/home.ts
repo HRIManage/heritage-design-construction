@@ -11,6 +11,14 @@ export const WALK = {
   doors: false,
 };
 
+// Homepage hero: the construction time-lapse and the photo it ends on.
+export const HERO_FILM = {
+  wide: "/video/hero-timelapse.mp4",
+  phone: "/video/hero-timelapse-phone.mp4",
+  first: "/images/hero-timelapse-start.webp",
+  finished: "/images/hdc-building-finished.webp",
+};
+
 export const HERO = {
   eyebrow: "Design · Supply · Build · Based in Lacey, WA",
   kicker: "One company. Start to finish.",

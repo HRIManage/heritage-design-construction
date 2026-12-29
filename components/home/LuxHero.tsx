@@ -1,16 +1,18 @@
 import Image from "next/image";
-import { HERO, WALK } from "@/lib/home";
+import HeroTimelapse from "@/components/home/HeroTimelapse";
+import { HERO, HERO_FILM } from "@/lib/home";
 import { SITE } from "@/lib/site";
 
 // Homepage opener, laid out like the sister site's hero: a label, the brand line, a two-line headline with the
 // silver italic phrase, the intro, two buttons and a frosted "showroom open" note; a card on the right points to
-// commercial construction. The photo drifts with the scroll (components/SiteMotion.tsx).
+// commercial construction. Behind it, a time-lapse of the building going up plays once. It drifts with the scroll (components/SiteMotion.tsx).
 export default function LuxHero() {
   return (
     <section className="lxh hero" id="hero">
       <div className="lxh-bg" data-lx-parallax aria-hidden="true">
-        <Image src={WALK.poster} alt="" fill preload sizes="100vw" />
+        <Image src={HERO_FILM.finished} alt="" fill preload sizes="100vw" />
       </div>
+      <HeroTimelapse />
       <div className="lxh-shade" aria-hidden="true"></div>
 
       <div className="lxh-inner">
