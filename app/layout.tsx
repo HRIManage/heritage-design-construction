@@ -13,6 +13,7 @@ import Footer from "@/components/sections/Footer";
 import SiteEffects from "@/components/SiteEffects";
 import SmoothScroll from "@/components/SmoothScroll";
 import SiteMotion from "@/components/SiteMotion";
+import { Analytics } from "@vercel/analytics/next";
 import JsonLd from "@/components/ui/JsonLd";
 import { BASE_URL, CITIES, SAME_AS, SITE } from "@/lib/site";
 
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: SITE.name, locale: "en_US" },
   twitter: { card: "summary_large_image" },
   title: {
-    default: "Heritage Design & Construction | Custom Kitchens & Remodeling in Lacey, WA",
+    default: "Heritage Design & Construction | Remodeling in Lacey, WA",
     template: "%s | Heritage Design & Construction",
   },
   description:
@@ -51,6 +52,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${serif.variable} ${manrope.variable}`}>
       <body>
+        <a className="skip" href="#top">Skip to content</a>
         <Header />
         <MenuSheet />
         <main id="top">{children}</main>
@@ -59,6 +61,8 @@ export default function RootLayout({
         <SiteEffects />
         <SmoothScroll />
         <SiteMotion />
+        {/* Vercel Web Analytics: cookie-free page counts. Does nothing until Analytics is turned on in the Vercel project. */}
+        <Analytics />
         <JsonLd
           data={{
             "@context": "https://schema.org",

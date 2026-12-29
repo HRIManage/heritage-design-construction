@@ -6,9 +6,9 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services/remodeling-packages" },
-  title: "Remodeling Packages | 10-Day Kitchen, Cabinet Refacing & Fast Bath",
+  title: "Remodeling Packages",
   description:
-    "Three focused remodeling packages from one South Sound team: the 10-Day Kitchen Program, cabinet refacing and the Fast Bath Program, with finishes chosen in our Lacey showroom.",
+    "Three focused packages from one South Sound team: the 10-Day Kitchen Program, cabinet refacing and Fast Bath, with finishes chosen in our Lacey showroom.",
 };
 
 const R = "/services/remodeling-services";

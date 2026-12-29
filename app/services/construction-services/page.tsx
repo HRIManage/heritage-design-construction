@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/construction-services" },
-  title: "Construction Services | New, Commercial & Tenant Improvements",
+  title: "New & Commercial Construction",
   description:
     "New construction, commercial construction and tenant improvements (TI) in the South Sound, designed, supplied and built by one Lacey, WA team.",
 };

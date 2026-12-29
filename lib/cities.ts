@@ -1,7 +1,7 @@
 // Content for each city landing page under /about/service-areas/<slug>.
 // Add a city by adding an entry here; the page, sitemap entry and links are built from it.
-// Copy is adapted from the old 10 Day Kitchens city pages (Graham and Shelton had none, so theirs is mostly
-// placeholders). Anything in [square brackets] is a placeholder.
+// Copy is adapted from the old 10 Day Kitchens city pages (Graham and Shelton had none, so theirs was written
+// from what the rest of the site already says). Anything in [square brackets] is a placeholder.
 export type CityPage = {
   slug: string;
   name: string;
@@ -544,19 +544,21 @@ export const CITY_PAGES: CityPage[] = [
     why: ["A better way", "to remodel in Graham."],
     lede: "Design-build remodeling for Graham homeowners: one team for the plan, the selections and the build, with a showroom about 45 minutes away.",
     intro: [
-      "[A few sentences about Graham homes: the age and style of the housing, and what owners usually want from a remodel.]",
-      "[What older or rural Graham properties tend to need: wells, septic, older wiring or other planning points.]",
+      "Graham is mostly unincorporated Pierce County, and its homes reflect that: 1990s and 2000s subdivisions off Meridian sit beside older houses on acreage, many with views toward Mount Rainier. Remodel requests here tend to be practical. Owners want kitchens that work for a busy household, more storage, and bathrooms that finally move past the original builder finishes.",
+      "Rural properties bring their own planning points. Many Graham homes run on a well and septic system, some have older wiring or a panel that is already near capacity, and larger lots can mean longer material deliveries. We check those details during the first walkthrough so the design and the schedule account for them from the start. Because Graham has no city government, permits go through Pierce County.",
       "Our Lacey showroom is about 45 minutes from Graham, so cabinets, counters, fixtures and finishes can usually be chosen in one focused visit before work begins.",
     ],
     neighborhoods: [
-      { name: "[Neighborhood]", note: "[What homes in [Neighborhood] usually need from a remodel.]" },
-      { name: "[Neighborhood]", note: "[What homes in [Neighborhood] usually need from a remodel.]" },
-      { name: "[Neighborhood]", note: "[What homes in [Neighborhood] usually need from a remodel.]" },
+      { name: "Meridian corridor", note: "Subdivisions along Meridian (SR 161) are often 20 to 30 years old, which puts their kitchens and baths right at the age where cabinets, counters and showers are ready for a full update on the same footprint." },
+      { name: "Kapowsin and the south end", note: "Homes toward Kapowsin are more often on acreage, so remodel plans weigh well and septic capacity, older electrical service and the extra effort of reaching a rural site." },
+      { name: "Frederickson edge", note: "Newer homes near Frederickson usually have sound layouts with basic finishes, so owners ask for warmer cabinetry, sturdier counters and a primary bath that feels finished rather than standard." },
     ],
     faq: [
-      { q: "Do you handle permits in Graham?", a: "[Answer to confirm.]" },
+      { q: "Do you handle permits in Graham?", a: "Yes. Graham is unincorporated, so permits go through Pierce County rather than a city. When the work needs one, we prepare the application and coordinate the inspections." },
+      { q: "Can you remodel a Graham home on a well and septic system?", a: "Yes. We review the well, septic and electrical service during the first walkthrough, so any limits they set are part of the design before the schedule is fixed." },
       { q: "Where do Graham homeowners make selections?", a: "At our Lacey showroom, about 45 minutes from Graham. Most homeowners can choose cabinets, counters, fixtures and finishes in one visit before the schedule is set." },
       { q: "Do you remodel bathrooms in Graham?", a: "Yes. We remodel primary suites, guest baths and walk-in showers, and our Fast Bath program handles tub-to-shower conversions and vanity upgrades in as little as 3 days." },
+      { q: "What does a kitchen remodel cost in Graham?", a: "10-Day Kitchen projects start at around $45,000 and rise with layout changes, cabinet count, materials and scope. Custom remodels are priced after we measure the space and agree on the work." },
     ],
     nearby: ["Spanaway", "Puyallup", "Yelm"],
   },
@@ -602,19 +604,21 @@ export const CITY_PAGES: CityPage[] = [
     why: ["Built for", "Shelton homes."],
     lede: "Remodeling for Shelton homes, planned around how they were built. Choose every finish in our Lacey showroom, about 35 minutes away.",
     intro: [
-      "[A few sentences about Shelton homes: the age and style of the housing, and what owners usually want from a remodel.]",
-      "[What older or rural Shelton properties tend to need: wells, septic, older wiring or other planning points.]",
+      "Shelton grew up as a timber town, and its housing still tells that story: early 1900s homes close to downtown, mid-century ranches on the hills above it, and lake and waterfront properties spread across Mason County. Many of these houses have kitchens that were last updated decades ago, with closed-in layouts and little counter space.",
+      "Older Shelton homes often need more than new finishes. Original plumbing, undersized electrical panels and uneven floors are common, and homes outside town may rely on a well or septic system. We look for those issues before the design is final, so they are priced and scheduled rather than discovered mid-project. Inside city limits, permits go through the City of Shelton; elsewhere in the county, through Mason County.",
       "Our Lacey showroom is about 35 minutes from Shelton, so cabinets, counters, fixtures and finishes can usually be chosen in one focused visit before work begins.",
     ],
     neighborhoods: [
-      { name: "[Neighborhood]", note: "[What homes in [Neighborhood] usually need from a remodel.]" },
-      { name: "[Neighborhood]", note: "[What homes in [Neighborhood] usually need from a remodel.]" },
-      { name: "[Neighborhood]", note: "[What homes in [Neighborhood] usually need from a remodel.]" },
+      { name: "Downtown and the historic core", note: "The oldest homes near downtown Shelton often have small, enclosed kitchens and aging plumbing, so remodels pair new cabinetry and counters with the updates hidden behind the walls." },
+      { name: "Hillcrest", note: "Hillcrest homes are largely mid-century, with solid structure but dated kitchens and baths, which makes them a good fit for same-layout remodels that change how the rooms look and work." },
+      { name: "Lake Limerick and the lake communities", note: "Lake and waterfront homes around Shelton tend to be weekend places becoming full-time homes, so owners ask for kitchens that handle everyday cooking and baths with finishes that stand up to moisture." },
     ],
     faq: [
-      { q: "Do you handle permits in Shelton?", a: "[Answer to confirm.]" },
+      { q: "Do you handle permits in Shelton?", a: "Yes. Homes inside Shelton go through the City of Shelton, and properties elsewhere in Mason County go through the county. We prepare the application and coordinate inspections when the work needs a permit." },
+      { q: "Do you work on older Shelton homes?", a: "Yes. We check plumbing, wiring and floors during the first walkthrough, so anything an older house needs is in the plan and the price before work starts." },
       { q: "Where do Shelton homeowners make selections?", a: "At our Lacey showroom, about 35 minutes from Shelton. Most homeowners can choose cabinets, counters, fixtures and finishes in one visit before the schedule is set." },
       { q: "Do you remodel bathrooms in Shelton?", a: "Yes. We remodel primary suites, guest baths and walk-in showers, and our Fast Bath program handles tub-to-shower conversions and vanity upgrades in as little as 3 days." },
+      { q: "Do you do whole-home remodels in Shelton?", a: "Yes. One designer plans the kitchen, baths and living spaces together, our showroom supplies the finishes, and our own crew builds it, so the house comes together as one project." },
     ],
     nearby: ["Olympia", "Tumwater"],
   },
