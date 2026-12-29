@@ -11,6 +11,9 @@ export const WALK = {
   doors: false,
 };
 
+// Homepage hero: the Martin Way building at dusk (Ben's photo).
+export const HERO_PHOTO = "/images/hdc-building-dusk.webp";
+
 export const HERO = {
   eyebrow: "Design · Supply · Build · Based in Lacey, WA",
   kicker: "One company. Start to finish.",
