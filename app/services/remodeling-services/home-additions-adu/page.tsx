@@ -53,7 +53,7 @@ export default function AdditionsPage() {
           { q: "How long does an addition or ADU take?", a: "[Answer to confirm.]" },
         ]}
       />
-      <Contact title={<>Let’s plan <em>your new space.</em></>} />
+      <Contact title={<>Let’s plan <em>your new space.</em></>} photo={{ src: "/images/kitchens.webp", alt: "Bright white kitchen with a wood-topped island" }} side="right" />
     </>
   );
 }

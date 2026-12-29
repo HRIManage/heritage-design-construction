@@ -482,6 +482,12 @@ export default async function CityPage({ params }: Props) {
       </section>
 
       <ConsultCta
+        photo={pick([
+          { src: "/images/sr-range.webp", alt: "Light wood kitchen with a black range hood" },
+          { src: "/images/pf-whistler.webp", alt: "White kitchen with glass-front cabinets and a wood-topped island" },
+          { src: "/images/sr-island-detail.webp", alt: "Stone island with a black faucet and light wood cabinets" },
+          { src: "/images/sr-wine-bar.webp", alt: "Walnut wine bar with a stone counter" },
+        ])}
         id="consult"
         title={pick([<>Start your {c.name} <em>remodel.</em></>, <>Plan your {c.name} <em>project.</em></>, <>Let&apos;s talk about <em>your {c.name} home.</em></>, <>Ready when <em>you are, {c.name}.</em></>])}
         text={pick([

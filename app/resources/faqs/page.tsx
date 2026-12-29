@@ -177,7 +177,7 @@ export default function FaqPage() {
         </div>
       </section>
 
-      <Contact title={<>Still have questions? <em>Let’s talk.</em></>} />
+      <Contact title={<>Still have questions? <em>Let’s talk.</em></>} photo={{ src: "/images/hdc-showroom-floor.webp", alt: "The Heritage showroom floor in Lacey" }} />
 
       <JsonLd
         data={{

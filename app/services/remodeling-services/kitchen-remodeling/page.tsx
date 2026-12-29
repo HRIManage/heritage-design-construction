@@ -69,7 +69,7 @@ export default function KitchenRemodelingPage() {
           { q: "How long does a custom kitchen take?", a: "[Typical timeline to confirm.]" },
         ]}
       />
-      <Contact title={<>Your dream kitchen <em>starts here.</em></>} />
+      <Contact title={<>Your dream kitchen <em>starts here.</em></>} photo={{ src: "/images/sr-wetbar.webp", alt: "Walnut cabinets with a white stone counter" }} />
     </>
   );
 }

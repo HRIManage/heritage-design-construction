@@ -50,7 +50,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <Contact />
+      <Contact photo={{ src: "/images/sr-wine-bar.webp", alt: "Walnut wine bar with a brass faucet and stone counter" }} />
     </>
   );
 }

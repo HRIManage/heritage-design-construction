@@ -26,7 +26,7 @@ export default function PortfolioPage() {
       </PageHero>
       <ProjectGallery />
       <Stories />
-      <Contact title={<>Like what you see? <em>Let’s build yours.</em></>} />
+      <Contact title={<>Like what you see? <em>Let’s build yours.</em></>} photo={{ src: "/images/pf-whistler.webp", alt: "White kitchen with glass-front cabinets and a wood-topped island" }} side="right" />
     </>
   );
 }

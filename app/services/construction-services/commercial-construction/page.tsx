@@ -55,7 +55,7 @@ export default function CommercialPage() {
           { q: "What size projects do you take on?", a: "[Answer to confirm.]" },
         ]}
       />
-      <Contact title={<>Let’s talk about <em>your space.</em></>} />
+      <Contact title={<>Let’s talk about <em>your space.</em></>} photo={{ src: "/images/office-lobby.webp", alt: "Finished office lobby with a black feature wall and timber windows" }} />
     </>
   );
 }

@@ -96,7 +96,7 @@ export default function RemodelingPage() {
 
       <FastBath />
       <Portfolio />
-      <Contact title={<>Ready to remodel? <em>Let’s plan it.</em></>} />
+      <Contact title={<>Ready to remodel? <em>Let’s plan it.</em></>} photo={{ src: "/images/sr-range.webp", alt: "Light wood kitchen with a black range hood" }} />
 
       <JsonLd
         data={{

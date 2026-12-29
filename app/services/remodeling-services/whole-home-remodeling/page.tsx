@@ -55,7 +55,7 @@ export default function WholeHomePage() {
           { q: "How long does a whole-home remodel take?", a: "[Typical timeline to confirm.]" },
         ]}
       />
-      <Contact title={<>Love where you live, <em>all over again.</em></>} />
+      <Contact title={<>Love where you live, <em>all over again.</em></>} photo={{ src: "/images/svc-remodel.webp", alt: "Open kitchen with a stone island and warm wood cabinets" }} />
     </>
   );
 }

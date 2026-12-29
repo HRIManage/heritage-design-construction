@@ -178,7 +178,7 @@ export default function ShowroomPage() {
       </section>
 
       <Brands />
-      <Contact title={<>Come see it <em>in person.</em></>} text="Book a complimentary showroom visit and walk through every finish with a designer." photo={{ src: "/images/sr-consult.webp", alt: "Designers going over a material board with a client" }} />
+      <Contact title={<>Come see it <em>in person.</em></>} text="Book a complimentary showroom visit and walk through every finish with a designer." photo={{ src: "/images/sr-wide.webp", alt: "The Heritage showroom in Lacey, with kitchen displays on both sides" }} side="right" />
     </>
   );
 }

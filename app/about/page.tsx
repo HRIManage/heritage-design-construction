@@ -95,7 +95,7 @@ export default function AboutPage() {
 
       <ShowroomZoom eyebrow="Heritage Design Center" title={<>Our showroom, <em>built by our team.</em></>} />
       <Stories />
-      <Contact />
+      <Contact photo={{ src: "/images/hdc-showroom-floor.webp", alt: "The Heritage showroom floor in Lacey" }} />
     </>
   );
 }

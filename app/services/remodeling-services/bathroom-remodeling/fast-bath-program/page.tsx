@@ -244,6 +244,7 @@ export default function FastBathPage() {
       />
 
       <ConsultCta
+        photo={{ src: "/images/pf-marble-bath.webp", alt: "Freestanding tub beside a tall window" }}
         title={<>Ready for a cleaner, <em>brighter bathroom?</em></>}
         text="We will look at your bathroom, your photos and your goals so you know whether Fast Bath or a full bathroom remodel is the better fit."
         steps={[
