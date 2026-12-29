@@ -15,6 +15,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import SiteMotion from "@/components/SiteMotion";
 import { Analytics } from "@vercel/analytics/next";
 import JsonLd from "@/components/ui/JsonLd";
+import Intro from "@/components/Intro";
 import { BASE_URL, CITIES, SAME_AS, SITE } from "@/lib/site";
 
 // Display + body pairing shared with the sister site (Heritage Design Center): Cormorant Garamond headlines, Jost text.
@@ -50,9 +51,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className={`${serif.variable} ${manrope.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning className={`${serif.variable} ${manrope.variable}`}>
       <body>
         <a className="skip" href="#top">Skip to content</a>
+        {/* Opening screen once per visit (components/Intro.tsx): decide before the first paint whether to show it. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{document.documentElement.classList.add(sessionStorage.getItem("hdc-intro")?"intro-skip":"intro-on")}catch(e){document.documentElement.classList.add("intro-on")}`,
+          }}
+        />
+        <Intro />
         <Header />
         <MenuSheet />
         <main id="top">{children}</main>
