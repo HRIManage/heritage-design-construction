@@ -1,0 +1,23 @@
+/* Depth: a soft shadow under every card, panel and framed photo so they lift off the page. Loaded last.
+   Full-bleed photos and split halves that touch the screen edge stay flat. Sections with a dark background get a deeper
+   shadow plus a hairline of light, because a plain shadow can't be seen there. */
+:root{--lift:0 1px 2px rgba(20,21,22,.1),0 6px 14px -6px rgba(20,21,22,.18),0 24px 40px -20px rgba(20,21,22,.42);
+  --lift-hi:0 2px 4px rgba(20,21,22,.1),0 12px 22px -8px rgba(20,21,22,.24),0 36px 54px -22px rgba(20,21,22,.5)}
+.bg-char,.bg-graph,.lxw,.lxc:not(.lxc-light),.on-dark,.lxr-stack.is-dark{
+  --lift:0 0 0 1px rgba(255,255,255,.09),0 10px 20px -6px rgba(0,0,0,.55),0 30px 48px -18px rgba(0,0,0,.85);
+  --lift-hi:0 0 0 1px rgba(255,255,255,.18),0 14px 26px -6px rgba(0,0,0,.6),0 40px 58px -18px rgba(0,0,0,.95)}
+.wc,.cards>.ph,.ph.shot,.cards>.sphoto,.est,.fb-aside,.kp,a.lxp-card,.prog,.svc2,.terms-note,
+.reasons-fig,.lxy-fig,.story-fig,.td-fit-fig,.ct-why-fig,.wr-fig,.pf3-img,.ct-gal-img,.post-img,.fb-row figure,.ba,
+.lxw-card,.lxs-card,.lxc-card,.gx-item,.pk-media,.dbd2-media,.tour-stage,.map,.cf-slab,.cl-slab,.tf-film figure,.tf-asks figure,.of-rows figure,.uf-strip li{box-shadow:var(--lift)}
+a.wc,a.kp,.lxp-card,a.prog,.lxw-card,.lxc-card,.gx-item{transition:box-shadow .5s var(--ease-lux),transform .5s var(--ease-lux),opacity .6s ease}
+a.wc:hover,a.kp:hover,a.lxp-card:hover,a.prog:hover,.lxw-card:hover,.lxc-card:hover,.gx-item:hover{box-shadow:var(--lift-hi)}
+/* room for the shadow inside the sideways-scrolling strip */
+.lxc-track{padding-bottom:52px}
+.uf-strip ul{padding-bottom:52px}
+/* supplier logo tiles: a lighter lift, the moving strip clips anything bigger */
+.blogo{box-shadow:0 1px 2px rgba(20,21,22,.08),0 8px 14px -8px rgba(20,21,22,.3)}
+.marquee{padding-bottom:16px;margin-bottom:-16px}
+/* the dark featured program card keeps readable text inside light sections */
+.on-light .kp.feat p{color:#c9c8c4}
+.on-light .kp:not(.feat){box-shadow:var(--lift)}
+.on-light .kp:not(.feat):hover{box-shadow:var(--lift-hi)}
