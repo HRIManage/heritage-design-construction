@@ -1,0 +1,24 @@
+/* Lacey page (our showroom's landing page): a near-black, premium opening so the chrome logo stands out.
+   Only the hero is darker; the rest of the page keeps the brighter .city-pop scheme. Accents are silver. */
+.city-pop.city-lux .phero{background:#050607}
+.city-pop.city-lux .phero .bgimg{z-index:0}
+.city-pop.city-lux .phero .bgimg::after{background:
+  linear-gradient(180deg,rgba(5,6,7,.98) 0%,rgba(5,6,7,.9) 12%,rgba(5,6,7,.4) 28%,rgba(5,6,7,0) 46%,rgba(5,6,7,0) 66%,rgba(5,6,7,.9) 100%),
+  linear-gradient(90deg,rgba(5,6,7,.92) 0%,rgba(5,6,7,.74) 34%,rgba(5,6,7,.3) 66%,rgba(5,6,7,.12) 100%),
+  linear-gradient(rgba(5,6,7,.32),rgba(5,6,7,.32))}
+/* soft silver light behind the logo, and a chrome rule under the header that fades at both ends */
+.city-pop.city-lux .phero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:
+  radial-gradient(620px 300px at 230px 40px,rgba(214,218,224,.16),rgba(214,218,224,.05) 45%,transparent 72%),
+  linear-gradient(90deg,transparent 0%,rgba(200,204,210,.55) 18%,rgba(244,245,246,.9) 50%,rgba(200,204,210,.55) 82%,transparent 100%) 0 140px/100% 1px no-repeat}
+.city-pop.city-lux .phero .wrap{z-index:2}
+.city-pop.city-lux .phero h1 em{background:linear-gradient(100deg,#9da1a6 0%,#f4f5f6 38%,#c3c6ca 55%,#eef0f2 72%,#9da1a6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-right:.06em}
+.city-pop.city-lux .phero .eyebrow{color:#cfd2d6;letter-spacing:.22em}
+.city-pop.city-lux .phero::after{background:linear-gradient(90deg,transparent,#c9ccd0 30%,#f4f5f6 50%,#c9ccd0 70%,transparent);opacity:.8}
+/* the header's logo gets a little more light while it sits over this hero */
+body:has(.city-lux) header.site:not(.solid) .logo img{filter:brightness(1.28) contrast(1.15) drop-shadow(0 0 26px rgba(225,229,235,.22)) drop-shadow(0 2px 2px rgba(0,0,0,.7))}
+@media (max-width:860px){
+  .city-pop.city-lux .phero::before{background:
+    radial-gradient(360px 200px at 120px 30px,rgba(214,218,224,.16),transparent 72%),
+    linear-gradient(90deg,transparent 0%,rgba(200,204,210,.5) 20%,rgba(244,245,246,.85) 50%,rgba(200,204,210,.5) 80%,transparent 100%) 0 101px/100% 1px no-repeat}
+  .city-pop.city-lux .phero .bgimg::after{background:linear-gradient(180deg,rgba(5,6,7,.98) 0%,rgba(5,6,7,.86) 16%,rgba(5,6,7,.7) 40%,rgba(5,6,7,.8) 70%,rgba(5,6,7,.95) 100%)}
+}
