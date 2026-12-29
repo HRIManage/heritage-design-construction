@@ -6,6 +6,7 @@ import "./pages.css";
 import "./motion.css";
 import "./editorial.css";
 import "./premium.css";
+import "./closing.css";
 import Header from "@/components/sections/Header";
 import MenuSheet from "@/components/sections/MenuSheet";
 import MobileBar from "@/components/MobileBar";

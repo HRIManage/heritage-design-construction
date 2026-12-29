@@ -48,6 +48,12 @@ export default function SiteMotion() {
         });
       });
 
+      // closing call to action: the dark slab rises into place over the photo
+      document.querySelectorAll(".cl-slab, .cf-slab").forEach((slab) => {
+        if (slab.getBoundingClientRect().bottom < 0) return;
+        gsap.from(slab, { y: 110, duration: 1.3, ease: "power3.out", clearProps: "transform", scrollTrigger: { trigger: slab.parentElement, start: "top 60%", once: true } });
+      });
+
       document.querySelectorAll("[data-lx-first]").forEach((first) => {
         gsap.fromTo(first, { clipPath: "inset(7% 8% 7% 8%)" }, {
           clipPath: "inset(0% 0% 0% 0%)", ease: "none",

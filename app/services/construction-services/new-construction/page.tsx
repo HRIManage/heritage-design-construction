@@ -52,7 +52,7 @@ export default function NewConstructionPage() {
           { q: "Do you handle permits and inspections?", a: "[Answer to confirm.]" },
         ]}
       />
-      <Contact title={<>Let’s talk about <em>your build.</em></>} />
+      <Contact title={<>Let’s talk about <em>your build.</em></>} photo={{ src: "/images/svc-remodel.webp", alt: "Open kitchen with a stone island and warm wood cabinets" }} />
     </>
   );
 }

@@ -371,6 +371,7 @@ export default function TenDayPage() {
       />
 
       <ConsultCta
+        photo={{ src: "/images/svc-remodel.webp", alt: "Open kitchen with a stone island and warm wood cabinets" }}
         id="qualify-form"
         title={<>Let&apos;s see if your kitchen <em>can move faster.</em></>}
         text="We will review your current layout, photos, selections and timeline so you know whether the 10-Day Kitchen Program or a full custom kitchen remodel is the better fit."

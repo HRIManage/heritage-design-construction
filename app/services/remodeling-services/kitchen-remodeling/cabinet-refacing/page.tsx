@@ -57,7 +57,7 @@ export default function RefacingPage() {
           { q: "Can I change my countertops at the same time?", a: "[Answer to confirm.]" },
         ]}
       />
-      <Contact title={<>New-look cabinets, <em>same great bones.</em></>} />
+      <Contact title={<>New-look cabinets, <em>same great bones.</em></>} photo={{ src: "/images/sr-sage-walnut.webp", alt: "Sage and walnut cabinet fronts with a white counter" }} />
     </>
   );
 }

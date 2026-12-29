@@ -73,7 +73,7 @@ export default function ServiceAreasPage() {
         </div>
       </section>
 
-      <Contact />
+      <Contact photo={{ src: "/images/hdc-exterior.webp", alt: "The Heritage building in Lacey at dusk", focus: "50% 62%" }} />
     </>
   );
 }

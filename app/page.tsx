@@ -31,10 +31,8 @@ export default function Home() {
         <LuxShowroom />
         <ServiceAreas />
         <Contact
-          backdrop={{
-            src: "/images/wh-kitchen.webp",
-            alt: "A finished open kitchen with a large island",
-          }}
+          grand
+          photo={{ src: "/images/wh-kitchen.webp", alt: "A finished open kitchen with a large island", focus: "50% 58%" }}
         />
       </div>
     </div>

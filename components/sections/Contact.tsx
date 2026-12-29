@@ -2,91 +2,41 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 import { SITE } from "@/lib/site";
 
-// Closing call to action: one calm, centered panel with a single clear next step.
-// Pages can swap the headline and line of copy. With `photo` it becomes a split: photo left, invitation right.
+// Closing call to action, the last thing on a page before the footer: a finished room in full light, with a dark
+// "stone" slab set into its lower corner and running along the bottom edge. Each page passes a photo that fits its topic.
+// `side` puts the slab on the side the photo can spare; `grand` is the taller homepage version. Styles: app/closing.css.
 export default function Contact({
-  title,
+  title = <>Let’s build <em>something exceptional.</em></>,
   text = "Book a complimentary consultation, in your home or at our Lacey showroom.",
   photo,
-  backdrop,
+  side = "left",
+  grand = false,
 }: {
   title?: ReactNode;
   text?: string;
-  photo?: { src: string; alt: string };
-  backdrop?: { src: string; alt: string };
+  photo: { src: string; alt: string; focus?: string };
+  side?: "left" | "right";
+  grand?: boolean;
 }) {
-  // Homepage closer: a full-bleed finished room under a dark wash, so it reads apart from the light showroom split above it
-  if (backdrop) {
-    return (
-      <section className="cta6" id="contact">
-        <Image className="cta6-bg" src={backdrop.src} alt={backdrop.alt} fill sizes="100vw" />
-        <div className="wrap cta6-inner">
-          <div className="eyebrow">Complimentary consultation</div>
-          <h2>{title ?? <>Let’s build <em>something exceptional.</em></>}</h2>
-          <p>{text}</p>
-          <div className="cta6-btns">
-            <a className="btn btn-chrome btn-xl cta6-main" href="/contact">Book a consultation <i aria-hidden="true">→</i></a>
-            <a className="btn btn-xl" href={SITE.tel}>Call {SITE.phone}</a>
-          </div>
-          <ul className="cta6-trust">
-            <li>No obligation</li>
-            <li>5-year warranty</li>
-          </ul>
-        </div>
-      </section>
-    );
-  }
-  if (photo) {
-    return (
-      <section className="cta5 on-light" id="contact">
-        <div className="wrap cta5-grid">
-          <figure className="cta5-fig">
-            <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 860px) 100vw, 50vw" />
-          </figure>
-          <div className="cta5-copy">
-            <div className="eyebrow">Complimentary consultation</div>
-            <h2 className="h2">{title ?? <>Let’s build <em>something exceptional.</em></>}</h2>
-            <p>{text}</p>
-            <div className="btns">
-              <a className="btn btn-ink cta5-main" href="/contact">Book a consultation <i aria-hidden="true">→</i></a>
-              <a className="btn" href={SITE.tel}>Call {SITE.phone}</a>
-            </div>
-            <ul className="cta5-perks">
-              <li>No obligation</li>
-              <li>5-year warranty</li>
-            </ul>
-            <dl className="cta5-info">
-              <div><dt>Visit</dt><dd><a href={SITE.directions} target="_blank" rel="noopener">{SITE.street}, {SITE.city}, {SITE.region} {SITE.zip}</a></dd></div>
-              <div><dt>Hours</dt><dd>Mon–Fri 9:00–5:30 · Saturday by appointment</dd></div>
-              <div><dt>Call</dt><dd><a href={SITE.tel}>{SITE.phone}</a></dd></div>
-            </dl>
-          </div>
-        </div>
-      </section>
-    );
-  }
   return (
-    <section className="cta4" id="contact">
-      <div className="wrap">
-        <div className="cta4-panel">
-          <div className="cta4-eyebrow"><span>Complimentary consultation</span></div>
-          <h2>{title ?? <>Let’s build <em>something exceptional.</em></>}</h2>
-          <p>{text}</p>
-          <div className="cta4-btns">
-            <a className="btn btn-ink btn-xl cta4-main" href="/contact">Book a consultation <i aria-hidden="true">→</i></a>
-            <a className="btn btn-xl" href={SITE.tel}>Call {SITE.phone}</a>
-          </div>
-          <ul className="cta4-trust">
-            <li>No obligation</li>
-            <li>5-year warranty</li>
-          </ul>
-        </div>
-        <div className="cta4-visit">
-          <div><small>Visit</small><a href={SITE.directions} target="_blank" rel="noopener">{SITE.street}<br />{SITE.city}, {SITE.region} {SITE.zip}</a></div>
-          <div><small>Hours</small><span>Mon–Fri 9:00–5:30<br />Saturday by appointment</span></div>
-          <div><small>Call</small><a href={SITE.tel}>{SITE.phone}</a></div>
-        </div>
+    <section className={`cl cl-${side}${grand ? " cl-grand" : ""}`} id="contact">
+      <div className="cl-photo">
+        <Image src={photo.src} alt={photo.alt} fill sizes="100vw" style={{ objectPosition: photo.focus }} />
       </div>
+      <div className="cl-slab">
+        <h2>{title}</h2>
+        <p className="cl-text">{text}</p>
+        <div className="cl-act">
+          <a className="btn btn-chrome" href="/contact">Book a consultation</a>
+          <a className="cl-call" href={SITE.tel}>or call {SITE.phone}</a>
+        </div>
+        <p className="cl-note">There’s no obligation, and our work carries a 5-year warranty.</p>
+      </div>
+      <dl className="cl-bar">
+        <div><dt>Showroom</dt><dd><a href={SITE.directions} target="_blank" rel="noopener">{SITE.street}<br />{SITE.city}, {SITE.region} {SITE.zip}</a></dd></div>
+        <div><dt>Hours</dt><dd>Mon–Fri 9:00–5:30<br />Saturday by appointment</dd></div>
+        <div><dt>Email</dt><dd><a href={`mailto:${SITE.email}`}>{SITE.email}</a></dd></div>
+      </dl>
     </section>
   );
 }

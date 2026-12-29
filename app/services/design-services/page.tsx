@@ -74,7 +74,7 @@ export default function DesignPage() {
 
       <Gallery eyebrow="Finishes up close" title={<>Every detail, <em>chosen with you.</em></>} photos={[{ src: "/images/sr-sage-walnut.webp", alt: "Sage green uppers over walnut base cabinets with a quartz top" }, { src: "/images/sr-wine-bar.webp", alt: "A walnut wine bar with a brass faucet and quartz backsplash" }, { src: "/images/sr-range.webp", alt: "A white oak kitchen display with a black range hood" }]} />
       <Showroom />
-      <Contact title={<>Let’s design it <em>together.</em></>} />
+      <Contact title={<>Let’s design it <em>together.</em></>} photo={{ src: "/images/sr-lectus.webp", alt: "Sage green and dark wood kitchen display in the Lacey showroom" }} side="right" />
 
       <JsonLd
         data={{

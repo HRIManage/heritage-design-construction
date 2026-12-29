@@ -53,7 +53,7 @@ export default function TiPage() {
           { q: "How long does a typical build-out take?", a: "[Typical timeline to confirm.]" },
         ]}
       />
-      <Contact title={<>Let’s talk about <em>your space.</em></>} />
+      <Contact title={<>Let’s talk about <em>your space.</em></>} photo={{ src: "/images/hdc-showroom-floor.webp", alt: "The finished Heritage showroom floor in Lacey" }} />
     </>
   );
 }

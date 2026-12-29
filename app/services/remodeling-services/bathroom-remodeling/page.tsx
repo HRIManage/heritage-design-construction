@@ -237,7 +237,7 @@ export default function BathroomPage() {
           { q: "Is financing available?", a: "Yes. Financing is available for qualified homeowners through GreenSky, our preferred lender. See our financing page for details." },
         ]}
       />
-      <Contact title={<>Your custom bathroom <em>starts here.</em></>} />
+      <Contact title={<>Your custom bathroom <em>starts here.</em></>} photo={{ src: "/images/pf-marble-bath.webp", alt: "Freestanding tub beside a tall window" }} side="right" />
     </>
   );
 }

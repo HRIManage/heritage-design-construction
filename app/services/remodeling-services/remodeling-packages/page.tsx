@@ -77,7 +77,7 @@ export default function PackagesPage() {
           <div className="btns"><Link className="btn btn-ink" href={p.href}>{p.cta} →</Link></div>
         </Split>
       ))}
-      <Contact title={<>Not sure which fits? <em>Let’s talk it through.</em></>} />
+      <Contact title={<>Not sure which&nbsp;fits? <em>Let’s talk it&nbsp;through.</em></>} photo={{ src: "/images/sr-island-detail.webp", alt: "Stone island with a black faucet and light wood cabinets" }} side="right" />
     </>
   );
 }

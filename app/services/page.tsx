@@ -29,7 +29,7 @@ export default function ServicesPage() {
       <Services />
       <KitchenOptions />
       <Why />
-      <Contact title={<>Your project, <em>start to finish.</em></>} />
+      <Contact title={<>Your project, <em>start to finish.</em></>} photo={{ src: "/images/sr-waterfall-island.webp", alt: "Marble waterfall island and light wood cabinets in the Lacey showroom" }} />
     </>
   );
 }

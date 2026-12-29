@@ -28,7 +28,7 @@ export default function ResourcesPage() {
           { icon: "pencil", title: "Advice / Blog", text: "Ideas and practical advice for planning your project.", href: "/resources/advice-blog", cta: "Read the blog" },
         ]}
       />
-      <Contact />
+      <Contact photo={{ src: "/images/sr-island-detail.webp", alt: "Stone island with a black faucet and light wood cabinets" }} side="right" />
     </>
   );
 }

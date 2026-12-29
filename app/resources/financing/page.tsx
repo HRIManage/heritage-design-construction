@@ -91,7 +91,7 @@ export default function FinancingPage() {
         </div>
       </section>
 
-      <Contact title={<>Let’s plan a project <em>that fits.</em></>} />
+      <Contact title={<>Let’s plan a project <em>that fits.</em></>} photo={{ src: "/images/sr-waterfall-island.webp", alt: "Marble waterfall island and light wood cabinets in the Lacey showroom" }} />
     </>
   );
 }
