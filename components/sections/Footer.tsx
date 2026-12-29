@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { CITIES, SITE, SOCIAL } from "@/lib/site";
+import Fact from "@/components/ui/Fact";
+import { CITIES, FACTS, SITE, SOCIAL } from "@/lib/site";
 import { cityHref } from "@/lib/cities";
 
 // The towns we serve; the ones with their own page are links.
@@ -151,7 +152,7 @@ export default function Footer() {
         </div>
         <div className="legal">
           <span className="legal-full">
-            © {year} Heritage Design &amp; Construction · Family owned since 2004 · WA Contractor Lic. <span className="tbd">[#]</span> · Insured <span className="tbd">[carrier]</span> · <span className="tbd">[BBB / NKBA]</span>
+            © {year} Heritage Design &amp; Construction · Family owned since 2004 · WA Contractor Lic. <Fact v={FACTS.license} /> · Insured <Fact v={FACTS.insurer} /> · <Fact v={FACTS.membership} />
           </span>
           <span>
             Sister company:{" "}
@@ -160,7 +161,7 @@ export default function Footer() {
             </a>{" "}
             · <Link href="/privacy">Privacy</Link> · <Link href="/accessibility">Accessibility</Link>
           </span>
-          <span className="legal-short">© {year} Heritage Design &amp; Construction · WA Lic. <span className="tbd">[#]</span></span>
+          <span className="legal-short">© {year} Heritage Design &amp; Construction · WA Lic. <Fact v={FACTS.license} /></span>
         </div>
       </div>
     </footer>

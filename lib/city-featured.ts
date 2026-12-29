@@ -52,7 +52,7 @@ export const FEATURED: Record<string, Featured> = {
     extraFaq: [
       DESIGN_FAQ,
       { q: "Do you take on high-end, custom kitchens in Tacoma?", a: "Yes. Beyond our 10-Day Kitchen program, we design and build custom kitchens with layout changes, custom cabinetry, natural stone and planned lighting. Pricing follows a site visit and a defined scope." },
-      { q: "Can I see a finished project near me in Tacoma?", a: "[Add how Tacoma clients can see finished work, such as a portfolio project or a referral to a past client.]" },
+      { q: "Can I see a finished project near me in Tacoma?", a: "Our portfolio shows finished kitchens and bathrooms from around the South Sound, including projects next door in University Place. Tell us what you are planning and we will show you the work closest to it at your consultation." },
     ],
   },
   olympia: {
@@ -72,7 +72,7 @@ export const FEATURED: Record<string, Featured> = {
     extraFaq: [
       DESIGN_FAQ,
       { q: "Do you remodel historic homes in Olympia?", a: "Yes. Older Olympia homes often need extra planning around original trim, wiring and plumbing. We assess those in the first consultation and design the remodel to suit the house." },
-      { q: "Can I see a finished project near me in Olympia?", a: "[Add how Olympia clients can see finished work, such as a portfolio project or a referral to a past client.]" },
+      { q: "Can I see a finished project near me in Olympia?", a: "Yes, our portfolio includes a finished Olympia kitchen, along with other kitchens and bathrooms from around the South Sound. At your consultation we can walk you through the projects closest to what you have in mind." },
     ],
   },
   "university-place": {
@@ -92,7 +92,7 @@ export const FEATURED: Record<string, Featured> = {
     extraFaq: [
       DESIGN_FAQ,
       { q: "Do you take on luxury kitchen and bath remodels in University Place?", a: "Yes. We design and build custom kitchens and primary suites with custom cabinetry, natural stone and planned lighting. Pricing follows a site visit and a defined scope." },
-      { q: "Can I see a finished project near me in University Place?", a: "[Add how University Place clients can see finished work, such as a portfolio project or a referral to a past client.]" },
+      { q: "Can I see a finished project near me in University Place?", a: "Yes. Our portfolio includes a University Place kitchen, and the bathroom before-and-after on our homepage is a University Place home too. We can walk you through both at your consultation." },
     ],
   },
   lacey: {
@@ -109,7 +109,7 @@ export const FEATURED: Record<string, Featured> = {
     ],
     extraFaq: [
       DESIGN_FAQ,
-      { q: "Can I visit the showroom without an appointment?", a: "[Confirm whether walk-ins are welcome during showroom hours, or if visits are by appointment.]" },
+      { q: "Can I visit the showroom without an appointment?", a: "The showroom is open Monday to Friday, 9:00 to 5:30, and on Saturday by appointment. If you would like to sit down with a designer, book a consultation first so someone is set aside for you." },
     ],
   },
 };

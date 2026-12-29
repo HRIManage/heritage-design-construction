@@ -63,7 +63,7 @@ export default function PrivacyPage() {
                 <p>We do not sell your information or share it for advertising.</p>
                 <p>
                   We share it only with the services that help us run the business, such as our website host, the service that delivers form messages to us
-                  (<Tbd>[Form service name]</Tbd>), and, when it is needed for your project, the suppliers and trade partners who work on it. If you apply for financing,
+                  (Resend), and, when it is needed for your project, the suppliers and trade partners who work on it. If you apply for financing,
                   your application goes directly to the lender you choose.
                 </p>
               </>

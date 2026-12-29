@@ -7,6 +7,8 @@ import KitchenOptions from "@/components/sections/KitchenOptions";
 import TenDay from "@/components/sections/TenDay";
 import FastBath from "@/components/sections/FastBath";
 import Portfolio from "@/components/sections/Portfolio";
+import Fact from "@/components/ui/Fact";
+import { FACTS } from "@/lib/site";
 import Contact from "@/components/sections/Contact";
 import { SITE } from "@/lib/site";
 
@@ -71,7 +73,7 @@ export default function RemodelingPage() {
           <div className="prose">
             <p>If your cabinet boxes are solid and the layout works, refacing gives your kitchen a new face: <strong>new doors, drawer fronts and finishes</strong> on your existing cabinets.</p>
             <p>You choose door styles, colors and hardware in our showroom, and our team handles the rest.</p>
-            <p>Pricing: <span className="tbd">[Refacing pricing to confirm]</span></p>
+            <p>Pricing: <Fact v={FACTS.refacingPrice} /></p>
             <div className="btns"><Link className="btn btn-ink" href="/services/remodeling-services/kitchen-remodeling/cabinet-refacing">Cabinet refacing →</Link></div>
           </div>
         </div>

@@ -43,7 +43,7 @@ export default function ContactPage() {
             <div className="btns">
               <a className="btn btn-ink" href={SITE.directions} target="_blank" rel="noopener">Get directions ↗</a>
             </div>
-            <Link className="btn" href="/contact/schedule-consultation">Schedule online →</Link>
+            {SITE.schedulerUrl && <Link className="btn" href="/contact/schedule-consultation">Schedule online →</Link>}
           </div>
         </div>
       </section>

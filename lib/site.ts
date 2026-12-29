@@ -18,6 +18,18 @@ export const SITE = {
   tourUrl: "",
   // Showroom video from the professional shoot (an .mp4 in /public/videos, or a YouTube/Vimeo embed link). Empty until then.
   tourVideo: "",
+  // Online booking page (for example a Calendly link). Empty until there is one; /contact/schedule-consultation shows the request form.
+  schedulerUrl: "",
+};
+
+// Facts still waiting on the owner. Replace the [placeholder] here and it changes everywhere it is used
+// (footer, FAQs, program cards and packages page).
+export const FACTS = {
+  license: "[#]", // WA contractor registration number
+  insurer: "[carrier]",
+  membership: "[BBB / NKBA]",
+  fastBathFrom: "[$X,XXX]", // Fast Bath starting price
+  refacingPrice: "[to confirm]", // for example "from $12,000"
 };
 
 // Absolute address used for canonical links, the sitemap, robots.txt, the business schema and share images.

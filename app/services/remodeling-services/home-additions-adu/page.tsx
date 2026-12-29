@@ -49,7 +49,7 @@ export default function AdditionsPage() {
       <Faq
         title={<>Additions & ADU <em>questions.</em></>}
         items={[
-          { q: "Do you handle permits for additions and ADUs?", a: "[Answer to confirm.]" },
+          { q: "Do you handle permits for additions and ADUs?", a: "Yes. Additions and ADUs need permits, and we coordinate the permits and inspections with your city or county. The first step is a consultation to look at your lot and what you want to add." },
           { q: "How long does an addition or ADU take?", a: "[Answer to confirm.]" },
         ]}
       />

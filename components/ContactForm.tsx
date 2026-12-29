@@ -26,7 +26,7 @@ export default function ContactForm() {
       <div className="form-done" role="status">
         <h3 style={{ fontSize: 28, marginBottom: 10 }}>Thank you.</h3>
         <p style={{ whiteSpace: "normal" }}>
-          Your request is on its way to our team. We&apos;ll call you within <span className="tbd">[one business day]</span> to set up your consultation.
+          Your request is on its way to our team. We&apos;ll call you to set up your consultation.
         </p>
       </div>
     );
@@ -95,7 +95,7 @@ export default function ContactForm() {
         <button className="btn btn-ink btn-xl" type="submit" disabled={state === "sending"}>
           {state === "sending" ? "Sending…" : "Request my consultation →"}
         </button>
-        <span className="note">We reply within <span className="tbd">[one business day]</span>. Prefer to talk? Call <a href={SITE.tel}>{SITE.phone}</a>. See how we handle your details in our <Link href="/privacy">privacy policy</Link>.</span>
+        <span className="note">Prefer to talk? Call <a href={SITE.tel}>{SITE.phone}</a>. See how we handle your details in our <Link href="/privacy">privacy policy</Link>.</span>
       </div>
       {state === "error" && (
         <p className="full form-err" role="alert">

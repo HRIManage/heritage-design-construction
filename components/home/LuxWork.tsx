@@ -1,5 +1,6 @@
 import { BA_PROJECTS } from "@/lib/home";
 import BeforeAfter from "@/components/ui/BeforeAfter";
+import { placeOf } from "@/lib/portfolio";
 import ProjectWall from "@/components/home/ProjectWall";
 
 // Homepage work: the kitchen and bath before/after pair, then the sister site's "Projects we're proud of" photo wall
@@ -19,7 +20,7 @@ export default function LuxWork() {
               <BeforeAfter before={p.before} after={p.after} beforeAlt={p.beforeAlt} afterAlt={p.afterAlt} sizes="(max-width: 860px) 100vw, 50vw" />
               <figcaption>
                 <span className="lxw-n">{String(i + 1).padStart(2, "0")}</span>
-                <span><b>{p.t}</b><small>{p.p}</small></span>
+                <span><b>{p.t}{placeOf(p.after) && ` – ${placeOf(p.after)}`}</b><small>{p.p}</small></span>
               </figcaption>
             </figure>
           ))}

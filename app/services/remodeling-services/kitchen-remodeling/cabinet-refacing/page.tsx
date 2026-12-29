@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
-import { Cards, Faq, Steps, Tbd, Intro, Gallery } from "@/components/ui/Blocks";
+import { Cards, Faq, Steps, Intro, Gallery } from "@/components/ui/Blocks";
+import Fact from "@/components/ui/Fact";
+import { FACTS } from "@/lib/site";
 import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
@@ -43,11 +45,12 @@ export default function RefacingPage() {
         steps={[
           { title: "Consultation", text: "We check your cabinet boxes and layout." },
           { title: "Selections", text: "Pick door styles, finishes and hardware at Heritage Design Center." },
-          { title: "Installation", text: "Our team installs your new doors and fronts. [Typical timeline to confirm.]" },
+          { title: "Installation", text: "Our team installs your new doors and fronts." },
         ]}
       />
       <Intro eyebrow="Investment" title={<>Refacing <em>pricing.</em></>} bg="paper">
-        <p><Tbd>[Refacing pricing to confirm.]</Tbd></p>
+        <p>What refacing costs depends on the size of your kitchen, the number of doors and drawers, and the door style and finish you choose. We check your cabinets, talk through your selections and give you a clear quote before any work begins.</p>
+        <p>Refacing pricing: <Fact v={FACTS.refacingPrice} />.</p>
       </Intro>
       <Gallery eyebrow="Before & after" title={<>Refaced <em>kitchens.</em></>} photos={[{ src: "/images/rf-before.webp", alt: "A kitchen with dated wood cabinets before" }, { src: "/images/rf-after.webp", alt: "The same kitchen with white cabinet fronts after" }, { src: "/images/rf-white-shaker.webp", alt: "A kitchen with white shaker cabinet doors" }]} />
       <Faq

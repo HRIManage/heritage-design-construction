@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
 // The sister site's gallery (heritagedesignctr.com/gallery) in HDC colors: photos at their own proportions in a
-// masonry of columns, a caption that rises in on hover, optional filter chips with counts, and a full-screen viewer
+// masonry of columns, a caption that rises in on hover, optional filter chips, and a full-screen viewer
 // with arrows, Esc and arrow-key controls. Used by the portfolio page and every page's Gallery block.
 export type GalleryPhoto = { src: string; alt: string; title?: string; tag?: string; place?: string; group?: string };
 
@@ -25,7 +25,6 @@ export default function GalleryGrid({
   const lastFocus = useRef<HTMLElement | null>(null);
 
   const visible = !filters || filter === "all" ? photos : photos.filter((p) => p.group === filter);
-  const count = (k: string) => (k === "all" ? photos.length : photos.filter((p) => p.group === k).length);
 
   const close = () => {
     setOpen(null);
@@ -60,7 +59,7 @@ export default function GalleryGrid({
         <div className="gx-filters" role="group" aria-label="Filter photos">
           {[{ k: "all", label: "All" }, ...filters].map((f) => (
             <button key={f.k} type="button" className="gx-chip" aria-pressed={filter === f.k} onClick={() => setFilter(f.k)}>
-              {f.label} <span className="n">{count(f.k)}</span>
+              {f.label}
             </button>
           ))}
         </div>
