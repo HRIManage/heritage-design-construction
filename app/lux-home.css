@@ -8,16 +8,8 @@
 
 /* ---------- hero ---------- */
 .lxh{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--charcoal);color:var(--offwhite);isolation:isolate}
-.lxh-bg,.lxh-film{position:absolute;inset:-6% 0 -14%;z-index:-2}
-.lxh-film{pointer-events:none;transition:opacity .6s}
-.lxh-film[data-state=off]{opacity:0}
-.lxh-film video{display:block;width:100%;height:100%;object-fit:cover}
-.lxh-film video,.lxh .lxh-bg img{object-position:18% 50%}
-.lxh-play{position:absolute;right:var(--lx-pad);top:clamp(160px,20vh,200px);z-index:2;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border:1px solid rgba(216,217,219,.32);background:rgba(15,16,16,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 11.5px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:#e4e5e7;cursor:pointer;transition:border-color .4s,background .4s}
-.lxh-play:hover{border-color:rgba(216,217,219,.6);background:rgba(15,16,16,.75)}
-.lxh-play:focus-visible{outline:2px solid #e9eaec;outline-offset:3px}
-.lxh-play svg{width:10px;height:10px;fill:currentColor}
-.lxh-bg img{object-fit:cover;animation:lxSettle 2.8s cubic-bezier(.25,.6,.3,1) both}
+.lxh-bg{position:absolute;inset:-6% 0 -14%;z-index:-2}
+.lxh-bg img{object-fit:cover;object-position:62% 50%;animation:lxSettle 2.8s cubic-bezier(.25,.6,.3,1) both}
 .lxh-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,16,16,.88) 0%,rgba(15,16,16,.62) 42%,rgba(15,16,16,.18) 78%,rgba(15,16,16,.05) 100%),linear-gradient(180deg,rgba(15,16,16,.55) 0%,transparent 26%,transparent 66%,rgba(15,16,16,.7) 100%)}
 .lxh-inner{position:relative;width:100%;max-width:1360px;margin:0 auto;padding:clamp(130px,16vh,180px) var(--lx-pad) clamp(110px,13vh,150px)}
 .lxh-inner>*{animation:lxRise 1s cubic-bezier(.22,.61,.24,1) both}
@@ -50,7 +42,7 @@
 @keyframes lxLine{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 @media (max-width:1100px){.lxh-card{display:none}}
 /* phones: the building fills the top of the screen and fades into charcoal under the headline */
-@media (max-width:640px){.lxh-bg,.lxh-film{inset:0 0 auto;height:460px}.lxh-film video,.lxh .lxh-bg img{object-position:30% 50%}.lxh-shade{background:linear-gradient(180deg,rgba(15,16,16,.72) 0,rgba(15,16,16,.12) 130px,rgba(15,16,16,.2) 240px,rgba(15,16,16,.86) 370px,#0f1010 445px)}.lxh-play{top:336px}.lxh-inner{padding-top:300px;padding-bottom:110px}.lxh-label{font-size:10.5px;letter-spacing:.18em}.lxh-ctas .btn{width:100%}.lxh-note{font-size:10.5px;letter-spacing:.12em}.lxh-scroll{display:none}}
+@media (max-width:640px){.lxh-bg{inset:0 0 auto;height:460px}.lxh-bg img{object-position:60% 50%}.lxh-shade{background:linear-gradient(180deg,rgba(15,16,16,.72) 0,rgba(15,16,16,.12) 130px,rgba(15,16,16,.2) 240px,rgba(15,16,16,.86) 370px,#0f1010 445px)}.lxh-inner{padding-top:300px;padding-bottom:110px}.lxh-label{font-size:10.5px;letter-spacing:.18em}.lxh-ctas .btn{width:100%}.lxh-note{font-size:10.5px;letter-spacing:.12em}.lxh-scroll{display:none}}
 
 /* ---------- services: widening panels + brand marquee ---------- */
 .lxs{background:var(--paper);color:var(--ink);padding-top:clamp(88px,10vw,150px)}
@@ -213,7 +205,6 @@
 
 @media (prefers-reduced-motion:reduce){
   .lxh-inner>*,.lxh-card,.lxh-bg img{animation:none}
-  .lxh-film{display:none}
   .lxh-dot,.lxh-scroll i,.lx-marquee-track{animation:none}
   .lxs-card,.lxp-card,.lxy-list li{transition:none}
 }
