@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { FACTS } from "@/lib/site";
 
 // Homepage overview of the two fixed-schedule programs. The full detail lives on each program page.
 export const PROGRAMS = [
@@ -21,7 +22,7 @@ export const PROGRAMS = [
     eyebrow: "Fast Bath",
     t: "A new bathroom, no long remodel.",
     p: "In as little as 3 days: tub-to-shower conversions, new surrounds and vanity upgrades, done right.",
-    facts: ["From [$X,XXX]", "5-year warranty"],
+    facts: [`From ${FACTS.fastBathFrom}`, "5-year warranty"],
     img: "/images/fb-room.webp",
     alt: "A finished Fast Bath bathroom",
     dark: false,

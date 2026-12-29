@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import JsonLd from "@/components/ui/JsonLd";
 import { BASE_URL, CITIES, SITE } from "@/lib/site";
@@ -25,7 +26,12 @@ export default function PageHero({
   const trail = [{ label: "Home", href: "/" }, ...crumbs];
   return (
     <section className={`phero${compact ? " phero-compact" : ""}`}>
-      {image && <div className="bgimg" aria-hidden="true" style={{ backgroundImage: `url(${image})` }} />}
+      {/* A real <img> preloaded from the <head>, so the photo (usually the largest thing on screen) shows sooner than a CSS background would. */}
+      {image && (
+        <div className="bgimg" aria-hidden="true">
+          <Image src={image} alt="" fill preload sizes="100vw" />
+        </div>
+      )}
       <div className="wrap">
         <div className="eyebrow lead">{eyebrow}</div>
         <h1>{title}</h1>

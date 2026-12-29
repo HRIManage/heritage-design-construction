@@ -18,6 +18,18 @@ export const SITE = {
   tourUrl: "",
   // Showroom video from the professional shoot (an .mp4 in /public/videos, or a YouTube/Vimeo embed link). Empty until then.
   tourVideo: "",
+  // Online booking page (for example a Calendly link). Empty until there is one; /contact/schedule-consultation shows the request form.
+  schedulerUrl: "",
+};
+
+// Facts still waiting on the owner. Replace the [placeholder] here and it changes everywhere it is used
+// (footer, FAQs, program cards and packages page).
+export const FACTS = {
+  license: "[#]", // WA contractor registration number
+  insurer: "[carrier]",
+  membership: "[BBB / NKBA]",
+  fastBathFrom: "[$X,XXX]", // Fast Bath starting price
+  refacingPrice: "[to confirm]", // for example "from $12,000"
 };
 
 // Absolute address used for canonical links, the sitemap, robots.txt, the business schema and share images.
@@ -26,8 +38,14 @@ export const SITE = {
 export const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "production" ? SITE.url : "http://localhost:3000");
 
-// Profiles for the business schema. Add each URL once it exists (Google Business Profile, Facebook, Houzz).
-export const SAME_AS: string[] = [];
+// Social profiles, shown in the footer. Add Google Business Profile and Houzz here once they exist.
+export const SOCIAL: { label: string; href: string }[] = [
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596922232072" },
+  { label: "Instagram", href: "https://www.instagram.com/heritagedesignconstruction/" },
+];
+
+// Profiles for the business schema (sameAs), so Google can tie them to this website.
+export const SAME_AS: string[] = SOCIAL.map((s) => s.href);
 
 export const CITIES = [
   "Olympia", "Lacey", "Tumwater", "Tacoma", "Puyallup", "Lakewood", "University Place", "Gig Harbor", "Federal Way", "Auburn",

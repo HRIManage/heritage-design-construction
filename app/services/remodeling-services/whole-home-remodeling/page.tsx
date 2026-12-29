@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
-import { Cards, Faq, Steps, Gallery, Intro, Tbd } from "@/components/ui/Blocks";
+import { Cards, Faq, Steps, Gallery, Intro } from "@/components/ui/Blocks";
 import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
@@ -46,12 +46,13 @@ export default function WholeHomePage() {
       />
       <Gallery eyebrow="Projects" title={<>Whole-home <em>transformations.</em></>} photos={[{ src: "/images/wh-open-plan.webp", alt: "An open kitchen and living space" }, { src: "/images/wh-kitchen.webp", alt: "A navy and white kitchen with a large island" }, { src: "/images/wh-bath.webp", alt: "A spa-style primary bathroom" }]} />
       <Intro eyebrow="Investment" title={<>Planning <em>your budget.</em></>}>
-        <p><Tbd>[How you price whole-home projects.]</Tbd></p>
+        <p>Every whole-home project is priced for the house in front of us. We measure the space, agree on which rooms and structural changes are included, and choose materials with you, so the quote reflects a defined scope.</p>
+        <p>If you are working to a budget, tell us early. It helps us show you where to spend and what could wait for a later phase. See our <Link href="/resources/financing">financing options</Link> too.</p>
       </Intro>
       <Faq
         title={<>Whole-home <em>questions.</em></>}
         items={[
-          { q: "Can I live at home during a whole-home remodel?", a: "[Answer to confirm.]" },
+          { q: "Can I live at home during a whole-home remodel?", a: "It depends on the scope. If the kitchen and bathrooms will be out of use at the same time, plan to stay elsewhere for part of the work. If the project can be done in stages, staying home may be possible. We talk it through with you before construction starts." },
           { q: "How long does a whole-home remodel take?", a: "[Typical timeline to confirm.]" },
         ]}
       />

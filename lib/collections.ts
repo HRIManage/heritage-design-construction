@@ -50,11 +50,11 @@ export const COLLECTIONS: Collection[] = [
   {
     id: "flooring",
     t: "Flooring",
-    p: "[Flooring description]",
+    p: "Wood-look flooring and sample boards to compare beside your cabinets, counters and tile.",
     img: "/images/sc-flooring.webp",
     alt: "A wood-look flooring display with sample boards",
     brands: [],
-    note: "[Flooring brands and links]",
+    note: "Ask a designer to walk you through the flooring options on display.",
   },
   {
     id: "hardware",

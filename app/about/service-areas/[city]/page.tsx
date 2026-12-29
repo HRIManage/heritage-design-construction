@@ -14,9 +14,11 @@ import { CITY_PAGES, cityHref, cityPage } from "@/lib/cities";
 import { FEATURED, TOUR } from "@/lib/city-featured";
 import Brands from "@/components/sections/Brands";
 import ShowroomTour from "@/components/ui/ShowroomTour";
+import { placeOf } from "@/lib/portfolio";
 import { CityHero, OlympiaFeature, TacomaFeature, UpFeature } from "@/components/sections/CityFeatured";
 import { reviewsFor } from "@/lib/reviews";
 import { BASE_URL, SITE } from "@/lib/site";
+import "@/app/showroom-landing.css";
 
 type Props = { params: Promise<{ city: string }> };
 
@@ -31,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!c) return {};
   return {
     alternates: { canonical: `/about/service-areas/${c.slug}` },
-    title: `${c.name} Kitchen & Bath Remodeling | Design-Build Contractor, ${c.name} WA`,
+    title: `${c.name} Kitchen & Bath Remodeling`,
     description: c.lede,
   };
 }
@@ -149,7 +151,7 @@ export default async function CityPage({ params }: Props) {
           <div className="eyebrow">{p3([`Why ${c.name} chooses Heritage`, `Why homeowners in ${c.name} call us`, `What sets us apart in ${c.name}`])}</div>
           <h2 className="h2">{c.why[0]} <em>{c.why[1]}</em></h2>
           <ol className="ct-list">
-            {reasons.map(([t, p], i) => (
+            {reasons.map(([t, p]) => (
               <li key={t}>
                 <h3>{t}</h3>
                 <p>{p}</p>
@@ -168,7 +170,7 @@ export default async function CityPage({ params }: Props) {
           <div className="eyebrow">{pick(["A recent transformation", "Before and after", "Drag to compare", "One of our remodels"])}</div>
           <h2 className="h2">{ba.t} <em>{ba.em}</em></h2>
           <p>{c.intro[0]}</p>
-          <p className="ct-ba-tag"><Tbd>[Name the {c.name} project shown here, or swap in one from {c.name}.]</Tbd></p>
+          <p className="ct-ba-tag">{p3(["A Heritage remodel from our portfolio.", "Shown: a recent project from our portfolio.", "A finished Heritage project, start to finish."])}</p>
           <Link className="link" href="/portfolio">{p3(["See more of our work →", "Browse the portfolio →", "More finished projects →"])}</Link>
         </div>
         <BeforeAfter
@@ -349,7 +351,7 @@ export default async function CityPage({ params }: Props) {
                 <div className="ct-gal-img">
                   <Image src={g.src} alt={g.alt} fill sizes={n === 0 ? "(max-width: 860px) 100vw, 58vw" : "(max-width: 860px) 50vw, 30vw"} />
                 </div>
-                <figcaption>{g.label}</figcaption>
+                <figcaption>{g.label}{placeOf(g.src) && ` – ${placeOf(g.src)}`}</figcaption>
               </figure>
             ))}
           </div>
@@ -372,7 +374,7 @@ export default async function CityPage({ params }: Props) {
                 <div className="eyebrow">Walk through the showroom</div>
                 <h2 className="h2">Walk the showroom <em>from home.</em></h2>
               </div>
-              <p>Step through the showroom in 3D, watch the video tour, or click through each stop from the front door to final selections. This is where every Heritage remodel is planned.</p>
+              <p>Step through the showroom in 3D, watch the video tour, or scroll through each stop from the front door to final selections. This is where every Heritage remodel is planned.</p>
             </div>
             <ShowroomTour stops={TOUR} tourUrl={SITE.tourUrl || undefined} tourVideo={SITE.tourVideo || undefined} />
           </div>
@@ -386,7 +388,7 @@ export default async function CityPage({ params }: Props) {
             <h2 className="h2">{f.asksTitle[0]} <em>{f.asksTitle[1]}</em></h2>
           </div>
           <ol className="ct-asks-list">
-            {f.asks.map((a, n) => (
+            {f.asks.map((a) => (
               <li key={a.t}>
                 <h3>{a.t}</h3>
                 <p>{a.p}</p>
@@ -425,7 +427,7 @@ export default async function CityPage({ params }: Props) {
   if (L === 1 || L === 3) trust.unshift(trust.pop()!);
 
   return (
-    <div className="city-pop">
+    <div className={home ? "city-pop city-lux" : "city-pop"}>
       {D && f?.heroImg ? (
         <CityHero design={D} eyebrow={`${c.name}, WA · ${c.county}`} title={<>{c.title[0]} <em>{c.title[1]}</em></>}
           lede={c.lede} image={f.heroImg.src} alt={f.heroImg.alt} url={url} name={c.name}>

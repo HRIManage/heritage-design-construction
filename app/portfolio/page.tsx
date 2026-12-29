@@ -7,7 +7,7 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/portfolio" },
-  title: "Portfolio | Kitchens, Bathrooms & Whole Home Remodels",
+  title: "Remodeling Portfolio",
   description: "Kitchens, bathrooms and whole-home remodels designed and built by Heritage Design & Construction across the South Sound.",
 };
 

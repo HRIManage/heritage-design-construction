@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
-import { Intro, Tbd } from "@/components/ui/Blocks";
+import Link from "next/link";
+import { Intro } from "@/components/ui/Blocks";
 import FastBath from "@/components/sections/FastBath";
 import Contact from "@/components/sections/Contact";
 
@@ -30,7 +31,7 @@ export default function EstimatorPage() {
       <FastBath />
       <Intro eyebrow="About the estimate" title={<>A starting point, <em>not a quote.</em></>} bg="paper">
         <p>The estimator gives a ballpark range. Your final price is confirmed after a visit with our team.</p>
-        <p><Tbd>[How the AI estimator works, and whether photos can be uploaded.]</Tbd></p>
+        <p>It asks about your bathroom size, the type of project, the finish level and your timing. You don&apos;t need photos for the estimate. If you would like us to see the room first, you can add photos to a <Link href="/contact/consultation-request">consultation request</Link>.</p>
       </Intro>
       <Contact />
     </>

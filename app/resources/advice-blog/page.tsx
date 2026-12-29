@@ -1,23 +1,16 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import Contact from "@/components/sections/Contact";
+import { POSTS, postHref, readMinutes } from "@/lib/posts";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/resources/advice-blog" },
-  title: "Advice & Blog | Remodeling Resources",
+  title: "Remodeling Advice & Blog",
   description: "Planning advice for kitchen, bathroom, whole-home and commercial projects from the Heritage Design & Construction team.",
 };
 
 const TOPICS = ["Kitchens", "Bathrooms", "Whole home", "Commercial", "Design"];
-// Photos stand in until each article has its own image.
-const POSTS = [
-  { topic: "Kitchens", img: "/images/sc-walnut-detail.webp", alt: "Walnut cabinetry with a quartz countertop" },
-  { topic: "Bathrooms", img: "/images/sc-tile-blue.webp", alt: "Blue vertical wall tile behind a vanity" },
-  { topic: "Design", img: "/images/sc-door-hardware.webp", alt: "Cabinet door samples with brass and black hardware" },
-  { topic: "Kitchens", img: "/images/pf-whistler.webp", alt: "A bright open kitchen with a long quartz island" },
-  { topic: "Whole home", img: "/images/wh-open-plan.webp", alt: "An open kitchen and living space" },
-  { topic: "Commercial", img: "/images/hdc-building.webp", alt: "The Lacey building our team built" },
-];
 
 export default function BlogPage() {
   return (
@@ -38,12 +31,12 @@ export default function BlogPage() {
             ))}
           </ul>
           <div className="posts">
-            {POSTS.map((p, i) => (
-              <article key={i}>
-                <div className="post-img fig-clip"><img src={p.img} alt={p.alt} loading="lazy" /></div>
-                <span className="num">{p.topic} · [X] min read</span>
-                <h3>[Article title]</h3>
-                <p>[One-sentence summary of the article.]</p>
+            {POSTS.map((p) => (
+              <article key={p.slug}>
+                <Link className="post-img fig-clip" href={postHref(p.slug)} tabIndex={-1} aria-hidden="true"><img src={p.img} alt="" loading="lazy" /></Link>
+                <span className="num">{p.topic} · {readMinutes(p)} min read</span>
+                <h2 className="post-t"><Link href={postHref(p.slug)}>{p.title}</Link></h2>
+                <p>{p.summary}</p>
               </article>
             ))}
           </div>

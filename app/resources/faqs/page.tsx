@@ -4,10 +4,11 @@ import Linkify from "@/components/ui/Linkify";
 import PageHero from "@/components/ui/PageHero";
 import JsonLd from "@/components/ui/JsonLd";
 import Contact from "@/components/sections/Contact";
+import { FACTS } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/resources/faqs" },
-  title: "FAQs | Remodeling Questions Answered",
+  title: "Remodeling FAQs",
   description:
     "Answers about the 10-Day Kitchen Program, Fast Bath, cabinet refacing, our Lacey showroom, warranty, licensing and the South Sound areas we serve.",
 };
@@ -38,7 +39,7 @@ const GROUPS: { title: string; items: QA[] }[] = [
         q: "What is cabinet refacing?",
         a: [
           "Cabinet refacing gives your kitchen new doors, drawer fronts and finishes while keeping your existing cabinet boxes. It suits kitchens whose layout and cabinet boxes are still in good shape.",
-          "Pricing: [refacing pricing to confirm].",
+          `Refacing pricing: ${FACTS.refacingPrice}.`,
         ],
       },
       {
@@ -68,7 +69,7 @@ const GROUPS: { title: string; items: QA[] }[] = [
       },
       {
         q: "How much does Fast Bath cost?",
-        a: ["Fast Bath pricing: [starting price to confirm]. Our Bathroom AI Estimator will give you a ballpark price online once pricing is published."],
+        a: [`Fast Bath projects start at ${FACTS.fastBathFrom}. Our Bathroom AI Estimator will give you a ballpark price online once pricing is published.`],
       },
       {
         q: "Do you do full custom bathroom remodels?",
@@ -99,7 +100,7 @@ const GROUPS: { title: string; items: QA[] }[] = [
       },
       {
         q: "Are you licensed and insured?",
-        a: ["Yes. Heritage Design & Construction is licensed and insured in Washington State. Contractor license: [# to confirm]."],
+        a: [`Yes. Heritage Design & Construction is licensed and insured in Washington State. Contractor license: ${FACTS.license}.`],
       },
       {
         q: "Do you offer a warranty?",
@@ -184,7 +185,7 @@ export default function FaqPage() {
           "@context": "https://schema.org",
           "@type": "FAQPage",
           mainEntity: GROUPS.flatMap((g) => g.items)
-            .filter((it) => !it.a.join(" ").startsWith("["))
+            .filter((it) => !it.a.join(" ").includes("["))
             .map((it) => ({
               "@type": "Question",
               name: it.q,

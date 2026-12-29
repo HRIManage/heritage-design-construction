@@ -130,9 +130,7 @@ html.lenis{scroll-behavior:auto!important}
 .bg-graph .gx-filters,.bg-char .gx-filters{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.14)}
 .gx-chip{flex:none;display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border:0;background:transparent;color:#6b6e72;font:500 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .35s var(--ease-lux),color .35s var(--ease-lux)}
 .gx-chip:hover{color:var(--ink)}
-.gx-chip .n{font-size:11px;letter-spacing:.04em;padding:3px 7px;background:rgba(17,18,18,.07)}
 .gx-chip[aria-pressed="true"]{background:var(--graphite);color:#fff}
-.gx-chip[aria-pressed="true"] .n{background:var(--silver-dark);color:#1b1c1d}
 .bg-graph .gx-chip{color:#b9bcc0}.bg-graph .gx-chip:hover{color:#fff}
 .bg-graph .gx-chip[aria-pressed="true"]{background:#f2f0ec;color:var(--ink)}
 .gx-chip:focus-visible,.gx-item:focus-visible,.gx-btn:focus-visible{outline:1px solid #a4a7ac;outline-offset:3px}
@@ -188,3 +186,6 @@ html.lenis{scroll-behavior:auto!important}
 .posts .post-img{position:relative;aspect-ratio:3/2;overflow:hidden;background:#1a1b1c}
 .posts .post-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease-lux)}
 .posts article:hover .post-img img{transform:scale(1.04)}
+.posts article{align-content:start}
+.posts .post-t a{color:inherit;text-decoration:none}
+.posts .post-t a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}

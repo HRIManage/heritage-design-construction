@@ -2,13 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import { Split } from "@/components/ui/Blocks";
+import Fact from "@/components/ui/Fact";
+import { FACTS } from "@/lib/site";
 import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services/remodeling-packages" },
-  title: "Remodeling Packages | 10-Day Kitchen, Cabinet Refacing & Fast Bath",
+  title: "Remodeling Packages",
   description:
-    "Three focused remodeling packages from one South Sound team: the 10-Day Kitchen Program, cabinet refacing and the Fast Bath Program, with finishes chosen in our Lacey showroom.",
+    "Three focused packages from one South Sound team: the 10-Day Kitchen Program, cabinet refacing and Fast Bath, with finishes chosen in our Lacey showroom.",
 };
 
 const R = "/services/remodeling-services";
@@ -19,7 +21,7 @@ const PACKAGES = [
     eyebrow: "10-Day Kitchen Program",
     title: <>A new kitchen <em>in 10 business days.</em></>,
     text: "Same layout, no months of disruption. A complete kitchen for qualified same-layout projects, planned up front so the install runs on a fixed schedule.",
-    rows: ["Keeps your existing layout", "Finishes chosen in our showroom", <>Pricing: <span className="tbd">[to confirm]</span></>],
+    rows: ["Keeps your existing layout", "Finishes chosen in our showroom", "From around $45,000"],
     image: "/images/sr-lectus.webp",
     alt: "A finished kitchen from the 10-Day Kitchen Program",
     href: `${R}/kitchen-remodeling/10-day-kitchen-program`,
@@ -29,7 +31,7 @@ const PACKAGES = [
     eyebrow: "Cabinet refacing",
     title: <>A new look, <em>same layout.</em></>,
     text: "New doors, drawer fronts and finishes on your existing cabinet boxes, for kitchens whose layout already works.",
-    rows: ["Keeps your cabinet boxes", "New doors, fronts and hardware", <>Pricing: <span className="tbd">[to confirm]</span></>],
+    rows: ["Keeps your cabinet boxes", "New doors, fronts and hardware", <>Pricing: <Fact v={FACTS.refacingPrice} /></>],
     image: "/images/rf-white-shaker.webp",
     alt: "White shaker cabinet doors after refacing",
     href: `${R}/kitchen-remodeling/cabinet-refacing`,
@@ -39,7 +41,7 @@ const PACKAGES = [
     eyebrow: "Fast Bath Program",
     title: <>A better bathroom, <em>made easy.</em></>,
     text: "Focused bathroom upgrades that keep your layout, planned and installed by our local team.",
-    rows: ["Keeps your bathroom layout", "Tile, vanity and fixtures from our showroom", <>Pricing: <span className="tbd">[to confirm]</span></>],
+    rows: ["Keeps your bathroom layout", "Tile, vanity and fixtures from our showroom", <>From <Fact v={FACTS.fastBathFrom} /></>],
     image: "/images/fb-room.webp",
     alt: "A bathroom finished through the Fast Bath Program",
     href: `${R}/bathroom-remodeling/fast-bath-program`,

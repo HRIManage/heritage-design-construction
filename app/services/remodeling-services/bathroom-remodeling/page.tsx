@@ -7,9 +7,9 @@ import Contact from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/remodeling-services/bathroom-remodeling" },
-  title: "Custom Bathroom Remodeling | Lacey, Olympia & the South Sound",
+  title: "Bathroom Remodeling in Lacey, WA",
   description:
-    "Full custom bathroom remodels from Heritage Design & Construction: new layouts, custom showers, tubs, vanities, tile and stone, with every selection made in our Lacey showroom.",
+    "Custom bathroom remodels in the South Sound: new layouts, showers, tubs, vanities, tile and stone, with every selection made in our Lacey showroom.",
 };
 
 const B = "/services/remodeling-services/bathroom-remodeling";
@@ -221,7 +221,7 @@ export default function BathroomPage() {
             <div className="eyebrow">Investment</div>
             <h2 className="h2">What a custom bathroom <em>costs.</em></h2>
           </div>
-          <p className="td-fine">[Typical custom bathroom price range, or a note that every quote is tailored to the room, layout and selections.]</p>
+          <p className="td-fine">Every custom bathroom is quoted for the room, the layout and the finishes you select. We measure the space and define the work with you first, so you know what the price includes before construction begins.</p>
         </div>
       </section>
 
